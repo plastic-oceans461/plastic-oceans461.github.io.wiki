@@ -1,5 +1,5 @@
 # Meeting Schedule
-Our team plans to meet at least once a week during the first seven weeks of the quarter and during the last three weeks, we plan to meet during class time on both Tuesdays and Thursdays.
+Our team plans to meet at least once a week during the first seven weeks of the quarter and meet twice a week during the last weeks of the quarter on Tuesdays and Thursdays.
 
 ## Meetings outside of class time (tentative: Colab or TE lab)
 * Wednesday, April 4th 3:30 - 5:30 pm
