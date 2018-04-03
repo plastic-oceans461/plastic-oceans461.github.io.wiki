@@ -1,4 +1,6 @@
 # Communication Policies
+intro
+
 ## Timeliness of Replies
 
 ## @ Mentions
