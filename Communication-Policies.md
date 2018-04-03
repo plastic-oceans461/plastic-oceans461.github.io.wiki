@@ -8,4 +8,4 @@ Replies should be made by the end of the day.
 Use mentions when urgent responses are necessary.
 
 ## Who Should Reply?
-The person who is mentioned or anyone who knows the answer.
+The person who is mentioned or anyone who knows the answer to promote collaboration of ideas.
