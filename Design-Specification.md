@@ -51,4 +51,28 @@ Users can enact change within their community or on a global scale by clicking o
 </p>
 <p><em><b>Figure 17.a & 17.b.</b> Campaigns that are visible in the application allows users to help enact more change once they have not only learned about plastic pollution, but have also made an effort to reduce their own plastic footprint.</em></p> 
 
+Clicking on ‘learn more’ brings the user to **Figure 17.b** where they can read more about the organization’s mission and how the user can help. The rationale behind including more information on the learn more page only, rather than on the list-view as well, was to keep the list short and concise for easy viewing initially. More information is only important to the user if they think the organization might have a campaign that matches their interest.
+
+Viewing the petitions category allows the user to see petitions started by other users of the application (**Figure 18**). Again, similar to before, we stuck with the design decision of using a list-view because it quickly allows users to browse the petitions. A “+” button in the lower-right corner allows users to create their own petition. The rationale behind using this kind of button is to allow users to create a petition no matter where they are at when scrolling; you never know when a user might be inspired to create a petition of their own.
+
+<p align="middle">
+<a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/3%20Action%20-%20Petitions.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/3%20Action%20-%20Petitions.jpeg" hspace="10" width="250px"/></a>
+</p>
+<p><em><b>Figure 18.</b> Petitions allow users to voice their own beliefs and opinions in order to enact change.</em></p> 
+
+To view more details about a petition, the user can click on one. Clicking on one allows a user to quickly see if any of their followers have signed the petition and even gives them the option to sign the petition themselves (**Figure 19.a**). One major design decision we made here is visible in **Figure 19.b.** We use a dialogue box when confirming if the user wants to sign the petition and by using the name on file within the application, the petition is automatically signed. The rationale behind this decision is that this saves the user time from having to enter their information manually, giving them time to read more petitions.
+
+<p align="middle">
+<a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/4%20Action%20-%20Petition%20Details.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/4%20Action%20-%20Petition%20Details.jpeg" hspace="10" width="250px"/></a>
+<a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/5%20Action%20-%20Petition%20Sign%20Confirm.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/5%20Action%20-%20Petition%20Sign%20Confirm.jpeg" hspace="10" width="250px"/></a>
+</p>
+<p><em><b>Figure 19.a & 19.b.</b> Gives the user more detail about a petition. Immediately shows the user the most crucial information about the petition, giving them the option to sign.</em></p>
+
+Furthermore, users can create their own petitions as well. If they think an issue should change, whether it’s at the global or local level, they can submit a petition for other users to view and possibly sign if they agree with it (**Figure 20**). We thought this would be a good design decision because it would allow users to voice their own thoughts, instead of only reading the opinions and beliefs of others (in **trending** for example). 
+
+<p align="middle">
+<a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/6%20Action%20-%20Create%20Petition.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/6%20Action%20-%20Create%20Petition.jpeg" hspace="10" width="250px"/></a>
+</p>
+<p><em><b>Figure 20.</b> A simple form allows users to create their own petitions for others to sign.</em></p>
+
 # References
