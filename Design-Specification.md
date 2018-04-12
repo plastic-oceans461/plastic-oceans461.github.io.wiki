@@ -43,4 +43,12 @@ After clicking on the details button found in the tooltip of the Ocean Gyres map
 </p>
 <p><em><b>Figure 4.a & 4.b.</b> The screens shown when clicking on the details button of the tooltip on the Ocean Gyres map. Users can see both facts about a particular garbage patch and its impacts on environment, human health, and socioeconomics.</em></p>
 
+Users can enact change within their community or on a global scale by clicking on the action section within our application. Reiterating on the design decision to put the two categories of ‘campaigns’ and ‘petitions’ near the top as seen in the **footprint** section, it quickly allows users to see the different categories available where they can help create change without forcing the user to look into another menu for these important sections (**Figure 17.a**). In terms of campaigns, we decided to include these so users could be aware of what global organizations are doing to help reduce plastic waste and pollution. Similarly, we made a major decision to show these campaigns in a list-view style so users can quickly scroll to find campaigns that interest them the most. Additionally, showing the location of the organization was an important design decision we made because it might encourage users to want to make an impact at a local level, where they can see the change take effect (**Figure 17.a**).
+
+<p align="middle">
+<a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/1%20Action%20-%20Campaigns.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/1%20Action%20-%20Campaigns.jpeg" hspace="10" width="250px"/></a>
+<a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/2%20Action%20-%20Campaigns%20Learn%20More.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/2%20Action%20-%20Campaigns%20Learn%20More.jpeg" hspace="10" width="250px"/></a>
+</p>
+<p><em><b>Figure 17.a & 17.b.</b> Campaigns that are visible in the application allows users to help enact more change once they have not only learned about plastic pollution, but have also made an effort to reduce their own plastic footprint.</em></p> 
+
 # References
