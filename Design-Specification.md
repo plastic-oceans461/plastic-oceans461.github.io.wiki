@@ -147,13 +147,18 @@ The last part of a user’s profile is the ‘followers’ and ‘following’ s
 With the use of our application, it is the perfect solution for educating people on oceanic plastic pollution while also giving them the ability to make changes personally with pledges or even enact change on a global scale via campaigns or petitions. Our application has the potential to make a big splash in reducing plastic waste from people all over the world.
 
 # References
-<em>Laist, David W. “Overview of the Biological Effects of Lost and Discarded Plastic Debris in the Marine Environment.” Marine Pollution Bulletin, Pergamon, 23 Aug. 2006, www.sciencedirect.com/science/article/pii/S0025326X8780019X.
+Laist, David W. “Overview of the Biological Effects of Lost and Discarded Plastic Debris in the 
+      Marine Environment.” Marine Pollution Bulletin, Pergamon, 23 Aug. 2006, www.sciencedirect.com/
+      science/article/pii/S0025326X8780019X.
 
-Mosbergen, Dominique. “The Oceans Are Drowning In Plastic -- And No One's Paying Attention.” The Huffington Post, TheHuffingtonPost.com, 12 May 2017, www.huffingtonpost.com/entry/plastic-waste-oceans_us_58fed37be4b0c46f0781d426.
+Mosbergen, Dominique. “The Oceans Are Drowning In Plastic -- And No One's Paying 
+      Attention.” The Huffington Post, TheHuffingtonPost.com, 12 May 2017, www.huffingtonpost.com/
+      entry/plastic-waste-oceans_us_58fed37be4b0c46f0781d426.
 
 Project AWARE. (n.d.). Retrieved April 10, 2018, from https://www.projectaware.org/
 
-The Big Catch. (n.d.). Retrieved April 10, 2018, from http://oceangeneration.org/gaming/the-big-catch/
+The Big Catch. (n.d.). Retrieved April 10, 2018, from http://oceangeneration.org/gaming/the-big-
+      catch/
 
-Zhao, K. (2018, April 9). Personal interview.</em>
+Zhao, K. (2018, April 9). Personal interview.
 
