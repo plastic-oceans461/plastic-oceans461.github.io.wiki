@@ -114,4 +114,12 @@ Furthermore, users can create their own petitions as well. If they think an issu
 </p>
 <p><em><b>Figure 20.</b> A simple form allows users to create their own petitions for others to sign.</em></p>
 
+Lastly, users can also view profiles of themselves and others who use the application. This is a major design decision of ours because we thought it would be very beneficial to have a profile system. The rationale for this results from users being able track their footprints against their friends’, hopefully encouraging them to reduce even more plastic waste, creating friendly competition. Profiles allow users to share basic information with each other, including name, location, and knowledge level (based on the quizzes) [**see Figure 21.a**]. Others can also even see a user’s recent activity, including activity from pledges and comments. Clicking on any post in a user's activity allows a user to see the comments on that post with the option to leave their own comment (**Figure 21.b**). This helps users keep themselves on track to accomplishing their goals when those goals are publicly visible to their followers.
+
+<p align="middle">
+<a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/1%20Profile%20Page.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/1%20Profile%20Page.jpeg" hspace="10" width="250px"/></a>
+<a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/2%20Profile%20Post%20Details.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/2%20Profile%20Post%20Details.jpeg" hspace="10" width="250px"/></a>
+</p>
+<p><em><b>Figure 21.a & 21.b.</b> User profiles allows users to check out their friends, encouraging some friendly competition when completing pledges.</em></p>
+
 # References
