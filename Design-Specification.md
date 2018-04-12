@@ -14,7 +14,7 @@ Our design pursues to help mitigate plastic pollution by educating users on exac
 
 <p align="middle">
 <img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/1%20Mobile%20UI.jpeg" hspace="20" width="250px"/>
-<img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/1%20Web%20UI.jpeg" hspace="20" height="300px"/>
+<img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/1%20Web%20UI.jpeg" hspace="20" height="250px"/>
 </p>
 **Figure 1.a & 1.b.** Mobile view versus the desktop view of our application. All key navigation is present in both views.
 
