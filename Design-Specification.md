@@ -12,8 +12,10 @@ To help mitigate this problem, we plan to design and develop a web-based applica
 
 Our design pursues to help mitigate plastic pollution by educating users on exactly what plastic pollution is and what they can do to reduce their own impact on the world’s oceans. All navigation for mobile devices will be fit into a toolbar across the bottom of the device. The design rationale for this is that users will be able to quickly switch between the different sections within our application (**Figure 1.a**) due to easy access with their thumbs. The rest of our design sketches will also take a mobile-first approach to ensure compatibility across multiple devices as it’s easier to scale content bigger than it is to scale it smaller to fit smaller devices. All important information will be displayed in the mobile view to begin with so additional information will only be added in the desktop view if there’s extra space not being used (**Figure 1.b**). This eliminates the risk of having to decide what information to discard at a later time during the development phase. When users view our application in the desktop view, the links will be displayed in a top navigation bar for easy access by the user while less visited links, such as profile and settings, are hidden in a hamburger menu out of the user’s way so the content area is maximized (**Figure 1.b**).
 
-<img align="left" src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/1%20Mobile%20UI.jpeg" hspace="20" width="100px"/>
-<img align="left" src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/1%20Web%20UI.jpeg" hspace="20" width="100px"/>
+<p align="middle">
+<img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/1%20Mobile%20UI.jpeg" hspace="20" width="150px"/>
+<img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/1%20Web%20UI.jpeg" hspace="20" height="150px"/>
+</p>
 **Figure 1.a & 1.b.** Mobile view versus the desktop view of our application. All key navigation is present in both views.
 
 # References
