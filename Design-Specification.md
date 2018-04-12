@@ -17,12 +17,12 @@ Our design pursues to help mitigate plastic pollution by educating users on exac
 <a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/1%20Web%20UI.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/1%20Web%20UI.jpeg" hspace="10" height="250px"/></a>
 </p>
 <b>Figure 1.a & 1.b.</b> Mobile view versus the desktop view of our application. All key navigation is present in both views.
-
+<br>
 After initially signing up for our application (not shown), users will be able to discover what oceanic plastic pollution is through the exploration of maps, timelines, and quizzes in the first section of our application. When first viewing the map tab of the discover section, users are greeted with two types of maps: one that displays how marine debris accumulates in particular locations in the ocean and another that depicts the locations where marine debris tends to accumulate along the shores of different locations worldwide (**Figure 2**). The first major design decision was made was to place an image of world map at the top of this page. The rationale behind this was to immediately display to users that the plastic found in oceans is not only a local problem, but also a global one as well that has a worldwide impact. Another design decision was to list the types of maps users could click on in a table view (**Figure 2**). The rationale for this design choice was to make it easier for users to quickly scroll through the available maps and quickly choose one to look at based on it’s name and its scale (either global or local, which is based on the size of the impact a particular problem has).
 
 <p align="middle">
 <a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/1%20Discover%20-%20Maps%20Tab.JPG"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/1%20Discover%20-%20Maps%20Tab.JPG" hspace="10" width="250px"/></a>
 </p>
-**Figure 2.** The initial screen shown when visiting the discover section. Immediately shows users the types of maps they can visit to see learn more about marine debris and where it accumulates on a global scale.
+<b>Figure 2.</b> The initial screen shown when visiting the discover section. Immediately shows users the types of maps they can visit to see learn more about marine debris and where it accumulates on a global scale.
 
 # References
