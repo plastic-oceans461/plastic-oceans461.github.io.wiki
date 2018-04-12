@@ -74,7 +74,7 @@ When a user accepts a pledge, or multiple pledges, they can view their active pl
 </p>
 <p><em><b>Figure 15.a & 15.b.</b> While viewing a user’s active pledges, they have the option to remove a pledge they no longer want to follow or even re-share a pledge they started earlier.</em></p> 
 
-To further educate users on the topic of oceanic plastic pollution, they can view a section of our application called **trending**. This section will include trend. We made the design decision to show the articles in a list style because we wanted users to be able to quickly scroll up and down to find articles that interested them the most to read into further (**Figure 16.a**). Users can also quickly see how many comments, likes, or downvotes an article has to get a taste of people’s reactions before reading the article themselves. The rationale behind allowing users to comment on trending news within our application (**Figure 16.b**) is due to the fact that we want people, who have similar mindsets in wanting to reduce their plastic footprint, to communicate. This way, users can encourage each other to keep up with their pledges (with likes and comments on individual replies as well) and aim for bigger goals the next week once they learn more how plastic is harming the environment this very moment.
+To further educate users on the topic of oceanic plastic pollution, they can view a section of our application called **trending**. This section will include trending news that can be received from an API that can filter news articles based on a text-based search. We made the design decision to show the articles in a list style because we wanted users to be able to quickly scroll up and down to find articles that interested them the most to read into further (**Figure 16.a**). Users can also quickly see how many comments, likes, or downvotes an article has to get a taste of people’s reactions before reading the article themselves. The rationale behind allowing users to comment on trending news within our application (**Figure 16.b**) is due to the fact that we want people, who have similar mindsets in wanting to reduce their plastic footprint, to communicate. This way, users can encourage each other to keep up with their pledges (with likes and comments on individual replies as well) and aim for bigger goals the next week once they learn more how plastic is harming the environment this very moment.
 
 <p align="middle">
 <a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/1%20Trending%20-%20News.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/1%20Trending%20-%20News.jpeg" hspace="10" width="250px"/></a>
@@ -82,7 +82,7 @@ To further educate users on the topic of oceanic plastic pollution, they can vie
 </p>
 <p><em><b>Figure 16.a & 16.b.</b> Trending news allows users to read how plastic is harming the environment right now, urging them to create discussions to help further reduce their own footprints and encourage their friends to do the same.</em></p> 
 
-Users can enact change within their community or on a global scale by clicking on the action section within our application. Reiterating on the design decision to put the two categories of ‘campaigns’ and ‘petitions’ near the top as seen in the **footprint** section, it quickly allows users to see the different categories available where they can help create change without forcing the user to look into another menu for these important sections (**Figure 17.a**). In terms of campaigns, we decided to include these so users could be aware of what global organizations are doing to help reduce plastic waste and pollution. Similarly, we made a major decision to show these campaigns in a list-view style so users can quickly scroll to find campaigns that interest them the most. Additionally, showing the location of the organization was an important design decision we made because it might encourage users to want to make an impact at a local level, where they can see the change take effect (**Figure 17.a**).
+Users can enact change within their community or on a global scale by clicking on the action section within our application. Reiterating on the design decision to put the two categories of ‘campaigns’ and ‘petitions’ near the top as seen in the **footprint** section, it quickly allows users to see the different categories available where they can help create change without forcing the user to look into another menu for these important sections (**Figure 17.a**). In terms of campaigns, we decided to include these so users could be aware of what global organizations are doing to help reduce plastic waste and pollution. To gather organization data and their campaigns, it will have to be datascraped from various organizations that support the reduction of plastic use to be displayed in our application. Similarly, we made a major decision to show these campaigns in a list-view style so users can quickly scroll to find campaigns that interest them the most. Additionally, showing the location of the organization was an important design decision we made because it might encourage users to want to make an impact at a local level, where they can see the change take effect (**Figure 17.a**).
 
 <p align="middle">
 <a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/1%20Action%20-%20Campaigns.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/1%20Action%20-%20Campaigns.jpeg" hspace="10" width="250px"/></a>
@@ -122,4 +122,41 @@ Lastly, users can also view profiles of themselves and others who use the applic
 </p>
 <p><em><b>Figure 21.a & 21.b.</b> User profiles allows users to check out their friends, encouraging some friendly competition when completing pledges.</em></p>
 
+A settings page allows users to change what content is displayed to others. This is an important design decision because users should have control over their information (**Figure 22.a**). Additionally, using a dialogue box to confirm any changes made to the profile is an important decision because it alerts the user they are making a change. If they make a change accidentally, they can immediately abort the operation or at least review what they did change, giving them complete control.
+
+<p align="middle">
+<a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/3%20Profile%20Settings.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/3%20Profile%20Settings.jpeg" hspace="10" width="250px"/></a>
+<a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/4%20Profile%20Settings%20Save.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/4%20Profile%20Settings%20Save.jpeg" hspace="10" width="250px"/></a>
+</p>
+<p><em><b>Figure 22.a & 22.b.</b> Settings allow users to control what others see on their profile.</em></p>
+
+A user's pledge list that can be seen via their profile is similar to what they see on the 'active pledges' screen under **footprint** (see **Figures 15.a & 23**). This design decision was made on purpose because by keeping the same interface, the user can quickly understand what information that they're looking at. Additionally, by doing this, users can see what pledges their friends are participating in and choose to participate in the same ones they are if they aren't already. This information would not have to be created again, as it would've been calculated earlier in the development stage for the initial implementation of the pledges.
+
+<p align="middle">
+<a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/5%20Profile%20Pledges.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/5%20Profile%20Pledges.jpeg" hspace="10" width="250px"/></a>
+</p>
+<p><em><b>Figure 23.</b> This part of a user's profile allows others to see what pledges another user has, encouraging competition.</em></p>
+
+The last part of a user’s profile is the ‘followers’ and ‘following’ sections. Figure 24 shows a list of a user’s followers. The rationale behind using the typical list-view style that you see in most applications that have followers is that users will quickly be able to navigate these types of lists without confusion. What is seen in Figure 24 would be similar to how a user’s following list would look like. From either of these lists, users can follow or unfollow users, keeping functionality that deals with follows all in one place. All data for these lists are user-generated.
+
+<p align="middle">
+<a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/7%20Profile%20Followers.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/7%20Profile%20Followers.jpeg" hspace="10" width="250px"/></a>
+</p>
+<p><em><b>Figure 24.</b> The typical view of a user's followers. Similar to how a user's following list would look like.</em></p>
+
+With the use of our application, it is the perfect solution for educating people on oceanic plastic pollution while also giving them the ability to make changes personally with pledges or even enact change on a global scale via campaigns or petitions. Our application has the potential to make a big splash in reducing plastic waste from people all over the world.
+
 # References
+_Laist, David W. “Overview of the Biological Effects of Lost and Discarded Plastic Debris in the Marine _
+      _Environment.” Marine Pollution Bulletin, Pergamon, 23 Aug. 2006, www.sciencedirect.com/science/article_
+      _/pii/S0025326X8780019X._
+
+_Mosbergen, Dominique. “The Oceans Are Drowning In Plastic -- And No One's Paying Attention.” The Huffington Post, _
+      _TheHuffingtonPost.com, 12 May 2017, www.huffingtonpost.com/entry/plastic-waste-_
+      _oceans_us_58fed37be4b0c46f0781d426._
+
+_Project AWARE. (n.d.). Retrieved April 10, 2018, from https://www.projectaware.org/_
+
+_The Big Catch. (n.d.). Retrieved April 10, 2018, from http://oceangeneration.org/gaming/the-big-catch/_
+
+_Zhao, K. (2018, April 9). Personal interview._
