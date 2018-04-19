@@ -34,8 +34,8 @@ A user who is already signed in should not be able to access this screen and sho
 
 #### Functionality: 
 * Users will be able to interact with all text fields and supply their information to satisfy the requirements outlined in the errors section below. Once they’re finished filling out the form, they will be able to interact with the submit button in order to submit their information. 
-* Submit button is enabled and brightly colored to demonstrate to the user that the form is submittable.
-* Submit button is disabled and colored grey to demonstrate to the user that the form cannot be submitted in its current state. 
+     * Submit button is enabled and brightly colored to demonstrate to the user that the form is submittable.
+     * Submit button is disabled and colored grey to demonstrate to the user that the form cannot be submitted in its current state. 
 * This form will monitor for all of the errors below and prevent users from submitting an inappropriately filled out form. 
 
 #### Errors: 
@@ -61,7 +61,7 @@ A user who is already signed in should not be able to access this screen and sho
 * If errors occur with the content they are entering in the text fields, an appropriate error should be displayed below the text field in a darker red font color and a smaller font size. This error text should be a real-time update and be displayed as the user types without the need to click submit to see the errors. 
 
 #### Page Access:
-Signed in users cannot access the sign up form and will be redirected to the Discover screen instead.
+* Signed in users cannot access the sign up form and will be redirected to the Discover screen instead.
 
 
 ### Sign In Screen
@@ -76,8 +76,8 @@ Signed in users cannot access the sign up form and will be redirected to the Dis
 
 #### Functionality: 
 * Users will be able to interact with all text fields and supply their information to satisfy the requirements outlined in the errors section below. Once they’re finished filling out the form, they will be able to interact with the submit button in order to submit their information. 
-* Submit button is enabled and brightly colored to demonstrate to the user that the form is submittable.
-* Submit button is disabled and colored grey to demonstrate to the user that the form cannot be submitted in its current state. 
+     * Submit button is enabled and brightly colored to demonstrate to the user that the form is submittable.
+     * Submit button is disabled and colored grey to demonstrate to the user that the form cannot be submitted in its current state. 
 * This form will monitor for all of the errors below and prevent users from submitting an inappropriately filled out form. 
 
 #### Errors:
@@ -85,7 +85,7 @@ Signed in users cannot access the sign up form and will be redirected to the Dis
 * Password text field is left blank.
 
 #### Success: 
-Users who supply the correct email address and password will be able to sign into our application. As soon as the submit button is clicked, the system should find the appropriate data and log the user in with their relevant information displayed throughout the website. The user will be redirected to the Discover screen after submitting the form.
+* Users who supply the correct email address and password will be able to sign into our application. As soon as the submit button is clicked, the system should find the appropriate data and log the user in with their relevant information displayed throughout the website. The user will be redirected to the Discover screen after submitting the form.
 
 #### Failure: 
 * Users who supply the incorrect login credentials or who fill out the form incorrectly will not be able to sign into our application.
@@ -99,8 +99,8 @@ Signed in users cannot access the sign in form and will be redirected to the Dis
 ### Logout Screen
 #### Features: 
 * An enabled button that has a label of “logout”.
-* Desktop view: displayed as the last item in the hamburger menu for easy access.
-* Mobile view: displayed as the last item within the settings page as mobile users rarely log out of their applications. 
+     * Desktop view: displayed as the last item in the hamburger menu for easy access.
+     * Mobile view: displayed as the last item within the settings page as mobile users rarely log out of their applications. 
 
 #### Functionality: 
 * Once the logout button is clicked the user is then redirected to the sign in screen and the user is no longer logged in our application.
@@ -109,44 +109,46 @@ Signed in users cannot access the sign in form and will be redirected to the Dis
 * When the user clicks the logout button, they are completely signed out of our application. The user’s data is no longer displayed within the application and their session has ended.
 
 #### Failure: 
-If a user clicks the logout button and they’re already logged out, they will simply be redirected to the sign in screen. Since the user has already been signed out, the system will not be required to clear any data for the user because they’ve already been signed out.
+* If a user clicks the logout button and they’re already logged out, they will simply be redirected to the sign in screen. Since the user has already been signed out, the system will not be required to clear any data for the user because they’ve already been signed out.
 
 #### Page Access: 
-Signed out users cannot access the logout screen and will be redirected to the sign up form instead. 
+* Signed out users cannot access the logout screen and will be redirected to the sign up form instead. 
+
 
 
 ### Forgot Password Screen
 #### Features:
 * Should contain 2 text fields:
-    * Username text field
-    * Email text field
+* Username text field
+* Email text field
 * Both of the text fields do not require input, but the user must provide input to at least one of the fields in order to submit a lost password request. 
 * Submit button (initially shown as grey and disabled).
 
 #### Functionality: 
-* When the user clicks the submit button with one of the fields filled out of their choosing, the user will then be sent an email with a link to reset their password.
+* With one of the fields filled out of their choosing, the submit button will be enabled and once the user clicks it, they will then be sent an email with a link to reset their password.
 
 #### Errors: 
 * Both text fields are left blank (only one text field must be filled in order to request a lost password, not both).
 * Either an invalid username or email is provided that is not stored in the database.
 
 #### Success:
-When the user clicks the submit button they will be sent an email with a link to reset their password. Clicking on this link will bring them to the Reset Password Screen.
+* When the user clicks the submit button they will be sent an email with a link to reset their password. Clicking on this link will bring them to the Reset Password Screen.
 
 #### Failure: 
 * Users who supply the incorrect credentials or fill out the form incorrectly will not receive an email and will be unable to reset their password.
 * If errors occur with the content they are entering in the text fields, an appropriate error should be displayed below the text field in a darker red font color and a smaller font size. This error text should be a real-time update and be displayed as the user types without the need to click submit to see the errors. 
-
+ 
 
 ### Reset Password Screen
 #### Features:
-* Should contain 2 text fields:
-    * New password text field (required)
-    * Confirm next password text field (required)
-* “Reset” button
+* Will contain 2 text fields:
+     * New password text field (required)
+     * Confirm new password text field (required)
+* “Reset” button.
 
 #### Functionality:
 * Displays password inputs as dots/asterisks to protect the user’s data and to provide privacy. 
+* Reset button submits the lost password request.
 
 #### Errors:
 * An error message is displayed in the following situations:
@@ -154,55 +156,67 @@ When the user clicks the submit button they will be sent an email with a link to
 * Password and confirm password fields are left blank
 
 #### Success:
-The user database is updated with the new password.
+* The user database is updated with the new password when matching input is supplied to both the new password and confirm new password text fields.
+* The user is then able to log in with the new password.
+
+#### Failure:
+* The user database is not updated with the new information and the user will not be able to log in with their new password.
+* If errors occur with the content they are entering in the text fields, an appropriate error should be displayed below the text field in a darker red font color and a smaller font size. This error text should be a real-time update and be displayed as the user types without the need to click submit to see the errors. 
 
 #### Page Access: 
-This page cannot be accessed by users who do not already have an account.
+* This page cannot be accessed by users who do not already have an account or who are not logged in; they will be redirected to the Sign In Screen.
+
 
 
 ### Navigation Bar
 #### Features:
-* The navigation bar a component will ALWAYS contain the following enabled buttons when a user is signed in:
-    * “Discovery” + World Icon
-    * “Footprint” + Footprint Icon
-    * “Quizzes” + Question Mark Icon
+* The navigation bar a component will ALWAYS contain the following enabled links when a user is signed in:
+     * “Discovery” + World Icon
+     * “Footprint” + Footprint Icon
+     * “Quizzes” + Question Mark Icon
 * The navigation bar should be displayed fixed across the screen, changing depending on the type of device that is used:
-* Desktop view: the navigation bar will be displayed across the top of the screen and will responsively resize with the screen resolution to always remain visible.
-    * A hamburger menu icon will also be displayed in the left corner of the navigation bar, before the name “Plastic Oceans,” to display a sub menu that includes links to the current user’s profile and account settings as well as a button to log out of the application.
-    * This navigation bar replaces the mobile navigation bar when the width of the current screen becomes bigger than 700 px.
-* Mobile view: the navigation bar will be displayed across the bottom
-    * Additionally, this view will have a top bar, that is fixed, that includes the page title (either Discovery, Footprint, or Quizzes) along with a user icon (simple icon of a person) aligned to the right that links to the user’s profile information.
-    * There will also be a “back” icon in the left hand corner of this bar that will redirect the current user to the previous screen they were on. 
-    * This navigation bar replaces the desktop navigation bar when the width of the current screen becomes smaller than or equal to 700 px.
-* The desktop navigation bar should accommodate at maximum 3 buttons that are right aligned with the Plastic Oceans logo left aligned.
-* The mobile navigation bar should accommodate at maximum 3 buttons that are equally spaced within the bar.
-* If a user is signed out, none of these tabs will be displayed to them. Instead these tabs will be replaced with tabs for:
-    * Sign Up
-    * Sign In
+     * Desktop view: the navigation bar will be displayed across the top of the screen and will responsively resize with the screen resolution to always remain visible.
+          * A hamburger menu icon will also be displayed in the left corner of the navigation bar, before the name “Plastic Oceans,” to display a sub menu that includes links to the current user’s profile and account settings as well as a button to log out of the application.
+          * This navigation bar replaces the mobile navigation bar when the width of the current screen becomes bigger than 700 px.
+     * Mobile view: the navigation bar will be displayed across the bottom
+          * Additionally, this view will have a top bar, that is fixed, that includes the page title (either Discovery, Footprint, or Quizzes) along with a user icon (simple icon of a person) aligned to the right that links to the user’s profile information.
+               * There will also be a “back” icon in the left hand corner of this bar that will redirect the current user to the previous screen they were on. 
+          * This navigation bar replaces the desktop navigation bar when the width of the current screen becomes smaller than or equal to 700 px.
+* The desktop navigation bar should accommodate at maximum 3 links that are right aligned with the Plastic Oceans logo left aligned.
+* The mobile navigation bar should accommodate at maximum 3 tabs that are equally spaced within the bar.
+
 
 #### Functionality:
 * The section the user is currently viewing should be a darker color on the navigation bar than the other sections, indicating that section has been selected. 
 * The user should be able to select different sections of the navigation bar by clicking on it. The application will transition to that section, that section will be selected on the navigation bar, and the previously selected section should be unselected.
-* Clicking on the Discovery button will take you to the Discovery Screen.
-* Clicking on the Footprint button will take you to the Footprint Screen.
-* Clicking on the Quizzes button will take you to the Quizzes Screen.
+     * Clicking on the Discovery button will take you to the Discovery Screen.
+     * Clicking on the Footprint button will take you to the Footprint Screen.
+     * Clicking on the Quizzes button will take you to the Quizzes Screen.
 * If a user clicks on a tab that they’re already viewing, the user will then be redirected to the home page of that tab:
-* Discover tab: this page will be the table view of the list of maps that the user can choose from to view.
-* Footprint tab: this page will be the signed in user’s footprint, which includes the details about their current footprint, their average footprint, and their active pledges.
-Quizzes tab: this page will be the table view of the list of quizzes that are currently available for the user to take.
+     * Discover tab: this page will be the table view of the list of maps that the user can choose from to view.
+     * Footprint tab: this page will be the signed in user’s footprint, which includes the details about their current footprint, their average footprint, and their active pledges.
+     * Quizzes tab: this page will be the table view of the list of quizzes that are currently available for the user to take.
+
 
 #### Success: 
-When a signed in user clicks a button they will be able to successfully navigate to the appropriate page for that tab as outlined above in functionality. 
+* When a signed in user clicks a link/tab they will be able to successfully navigate to the appropriate page for that link/tab as outlined above in functionality.  
 
 #### Failure: 
-* If a user is signed out, the navigation bar will not be accessible to them. 
-* If a user signs out and happens to leave another tab open where it “looks” like they’re still logged in, they will be redirected to the sign in page if they try to interact with ANY element on the page. The appropriate buttons will be displayed in their navigation bar as outlined above. 
+* If a user is signed out:
+     * Mobile view: None of these tabs will be displayed to them. Instead these tabs will be replaced with tabs for:
+          * Sign Up
+          * Sign In
+     * Desktop view: The links will still be displayed, but all content in the hamburger menu will be replaced with an error stating:
+          * “Please sign up or sign in to view this content.”
+               * “Sign up” or “sign in” will link to the appropriate screens.
+          * Clicking on any of the three links in the navigation bar will immediately redirect the user to the Sign In Screen, prompting the user to sign in before viewing content.
+* If a user signs out and happens to leave another tab open where it “looks” like they’re still logged in, they will be redirected to the sign in page if they try to interact with ANY element on the page. The appropriate buttons will be displayed in their navigation bar or hamburger menu as outlined above. 
+
 
 #### Access: 
 * The Discovery, Footprint, and Quizzes tabs are only visible when users are signed in.
 * The Sign Up and Sign in tabs are only visible when users are signed out.
 * These tabs will never be displayed at the same time; one is always chosen based on the current user’s signed in/out state.
-
 
 ### Tabs Bar
 #### Features:
@@ -213,223 +227,319 @@ When a signed in user clicks a button they will be able to successfully navigate
 * The currently selected tab should be indicated with a small arrow below it.
 * The tab the user is currently on will be disabled, preventing users from navigating to the tab they are already on. The other tab will remain enabled. 
 * Details for how each tab bar functions is provided in the functionality of those respective screens in their respective tables below. These tab bars are located on the following pages:
-* Individual map pages that a user views after clicking on a particular map from the Discover Screen’s homepage table. 
-* The Footprint Screen’s home page.
+     * Individual map pages that a user views after clicking on a particular map from the Discover Screen’s homepage table. 
+     * The Footprint Screen’s home page.
 
 #### Success: 
-When a signed in user clicks a tab they will be able to successfully navigate to the appropriate page for that button.
+* When a signed in user clicks a tab they will be able to successfully navigate to the appropriate page for that button.
 
 #### Failure:
-If the user clicks on a tab they are currently on, the page will not refresh the user’s page. 
+* If the user clicks on a tab they are currently on, the page will not refresh the user’s page and nothing will happen.
 
 #### Access:
-If a user is not signed in, there will be no tab bars visible elsewhere in the application.
+* If a user is not signed in, there will be no tab bars visible elsewhere in the application.
 
-
-### Discover Screen
+### Discovery Screen
 #### Features:
 * This section should contain a table with 2 clickable buttons allowing access to different sub-features:
-    * “Ocean Gyres”
-    * “Marine Debris”
-* When entering the Discovery Screen, neither button should be selected and a world map should be displayed above the list
+     * “Ocean Gyres”
+     * “Marine Debris”
+* When entering the Discovery Screen, neither button should be selected and a world map should be displayed above the table view.
 
 #### Functionality:
-* Clicking on the “Ocean Gyres” button should take the user to the Ocean Gyres Screen
-* Clicking on the “Marine Debris” button should take the user to the Marine Debris Screen
+* Clicking on the “Ocean Gyres” button should redirect the user to the Ocean Gyres Screen.
+* Clicking on the “Marine Debris” button should redirect the user to the Marine Debris Screen.
 
+#### Page Access:
+* Only signed in users may access the information under this screen and will be redirected to the Sign In Screen if they’re not logged in.
 
 ### Discover / Ocean Gyres Screen
 #### Features:
-* This section should contain a scrollable world map zoomed into a specific location
-* Clickable garbage patches in the ocean should be represented by small icons of plastic debris inside dotted ovals
-* A back arrow should be placed at the top left corner of the screen
+* This section should contain a scrollable world map zoomed into a general location centered over the Pacific Ocean, as this contains the largest garbage patch.
+* There should be 5 clickable garbage patches in the ocean, which are represented by small icons of plastic debris inside dotted ovals:
+     * Indian Ocean Gyre
+     * North Pacific Ocean Gyre
+     * South Pacific Ocean Gyre
+     * North Atlantic Ocean Gyre
+     * South Atlantic Ocean Gyre
+     * See this link for more details on general locations: https://www.sciencelearn.org.nz/system/images/images/000/000/773/full/Map-of-ocean-gyres20160203-5318-1qufgnt.jpg?1522296740
+* In mobile view: a back arrow should be placed at the top left corner of the screen.
+
 
 #### Functionality:
 * Clicking on a garbage patch will open up a tooltip containing the following details:
-    * The name of the garbage patch
-    * “Details” button
-* Clicking on the “Details” button will open up a Garbage Patch Screen titled with the name of the corresponding garbage patch
-* Clicking on the back arrow should bring the user back to the Discover Screen
+     * The name of the garbage patch.
+     * “Details” button.
+* Clicking on the “Details” button will open up a Garbage Patch Screen titled with the name and information of the corresponding garbage patch.
+* For mobile view only:
+     * Clicking on the back arrow in the navigation bar should bring the user back to the Discover Screen.    
 
+#### Page Access:
+* Only signed in users may access the information under this screen and will be redirected to the Sign In Screen if they’re not logged in.
 
 ### Discover / Ocean Gyres / Garbage Patch Screen
+
 #### Features:
 * This sections should contain a Tabs Bar with 2 clickable tabs allowing access to different subfeatures:
-    * “Facts”
-    * “Effects”
-* A map zoomed into the specific garbage patch should be placed above the tabs
-* The map should show visuals of the different ocean currents around the garbage patch
-* A back arrow should be placed at the top left corner of the screen
+     * “Facts”
+     * “Effects”
+* The “Facts” tab is automatically selected when the user first loads the page and is defaultly disabled.
+* A map zoomed into the specific garbage patch the user previously clicked on should be placed above the tabs.
+* The map should show visuals of the different ocean currents around the garbage patch. 
+     * See this link for more details on how this should be displayed: https://www.sciencelearn.org.nz/system/images/images/000/000/773/full/Map-of-ocean-gyres20160203-5318-1qufgnt.jpg?1522296740
+* In mobile view: a back arrow should be placed at the top left corner of the screen.
 
 #### Functionality:
-* When entering the Garbage Patch Screen the “Facts” tab is automatically selected
-* Clicking on the back arrow should bring the user back to the Ocean Gyres
+* Clicking on the “Facts” tab will show the facts of the specific garbage patch selected by the user. The image above the Tabs Bar remains the same.
+     * “Facts” tab becomes disabled when clicked on and the “Effects” tab becomes enabled.
+* Clicking on the “Effects” tab will show the effects of the specific garbage patch selected by the user. The image above the Tabs Bar remains the same.
+     * “Effects” tab becomes disabled when clicked on and the “Facts” tab becomes enabled.
+* For mobile view only:
+     * Clicking on the back arrow in the navigation bar should bring the user back to the Discover / Ocean Gyres Screen.
+* If a user selects the same tab in the Tabs Bar that they’ve already selected, the page does not refresh.
+
+#### Page Access:
+* Only signed in users may access the information under this screen and will be redirected to the Sign In Screen if they’re not logged in.
 
 
 ### Discover / Ocean Gyres / Garbage Patch / Facts Screen
 #### Features:
-* This section should contain facts about the corresponding garbage patch pulled from government websites such as the National Oceanic and Atmospheric Association
+* This section should contain textual facts about the corresponding garbage patch as well as pictures. These are pulled from government websites such as the National Oceanic and Atmospheric Association and displayed in a list-style.
+     * Facts retrieved from: https://marinedebris.noaa.gov/discover-issue
+
+#### Functionality:
+* Shares facts with the users about the extent of the different garbage patches in the world’s oceans. 
+
+#### Page Access:
+* Only signed in users may access the information under this screen and will be redirected to the Sign In Screen if they’re not logged in.
+
 
 
 ### Discover / Ocean Gyres / Garbage Patch / Effects Screen
 #### Features:
-* This section should contain environmental, health, and socioeconomic impacts of the garbage patch pulled from government websites such as the National Oceanic and Atmospheric Association
+* This section should contain textual facts about the corresponding garbage patch as well as pictures. These are pulled from government websites such as the National Oceanic and Atmospheric Association and displayed in a list-style.
+* Effects retrieved from: https://marinedebris.noaa.gov/discover-issue
+
+#### Functionality:
+* Shares the effects of garbage patches with the users and educates them on the detrimental effects these garbage patches can have on our ocean’s ecosystems. 
+
+#### Page Access:
+* Only signed in users may access the information under this screen and will be redirected to the Sign In Screen if they’re not logged in.
+
 
 
 ### Discover / Marine Debris Screen
 #### Features:
-* This section should contain a scrollable world map zoomed into a specific location
-* The shorelines should be lined with clickable circles containing numbers denoting the total number of plastics that have been collected from the respective area along the shoreline
+* This section should contain a scrollable world map.
+* The shorelines of countries should be lined with clickable circles containing numbers denoting the total number of plastics that have been collected from the respective area along the shoreline.
+* Data is retrieved from: http://www.marinedebris.engr.uga.edu/newmap/
+* In mobile view: a back arrow should be placed at the top left corner of the screen.
 
-#### Functionality:
+Functionality:
 * Clicking on a circle should open up a tooltip containing the following information:
-    * Total number of plastics that have been collected from that area + “pieces of plastic that have been collected:”
-    * A list of the amount of each specific type of plastic that has been collected (e.g. “10 plastic bags”)
-    * A “Close” button
-* Clicking the close button in the tooltip should close the tooltip
+     * Total number of plastics that have been collected from that area + “pieces of plastic that have been collected:”
+     * A list of the amount of each specific type of plastic that has been collected (e.g. “10 plastic bags”)
+     * A “Close” button
+* Clicking the close button in the tooltip will close the tooltip.
+* For mobile view only:
+     * Clicking on the back arrow in the navigation bar should bring the user back to the Discover Screen.
+
+#### Page Access:
+* Only signed in users may access the information under this screen and will be redirected to the Sign In Screen if they’re not logged in.
 
 
 ### Footprint Screen
+
 #### Features: 
 * This section should contain a Tabs Bar with 2 clickable tabs allowing access to different sub-features:
-    * “My Footprint”
-    * “Active Pledges”
+     * “My Footprint”
+     * “Active Pledges”
 
 #### Functionality:
 * When entering the Footprint Screen, the “My Footprint” tab is automatically selected.
-* The My Footprint Screen should be displayed when the “My Footprint” tab is selected and the Active Pledges Screen should be shown when the “Active Pledges” tab is 
+* The My Footprint Screen should be displayed when the “My Footprint” tab is selected and the Active Pledges Screen should be shown when the “Active Pledges” tab is.
+     * “My Footprint” tab becomes disabled when clicked on and the “Active Pledges” tab becomes enabled.
+     * “Active Pledges” tab becomes disabled when clicked on and the “My Footprint” tab becomes enabled.
+* If a user selects the same tab in the Tabs Bar that they’ve already selected, the page does not refresh.
+
+#### Page Access:
+* Only signed in users may access the information under this screen and will be redirected to the Sign In Screen if they’re not logged in.
 
 
 ### Footprint / My Footprint Screen
 #### Features:
 * This section contains the following subsections:
-    * Location
-    * Pledges
-    * The Location subsection contains the following:
-    * “Location” followed by the user’s location type (i.e. “Urban City”)
-    * A measurement of the user’s footprint calculated based off of the pledges that they sign (grams per week)
-    * An average person’s footprint (grams per week)
+     * Location
+     * Pledges
+* The Location subsection contains the following:
+     * “Location” followed by the user’s location type (i.e. “Urban City”).
+     * A measurement of the user’s footprint calculated based off of the pledges that they sign (grams per week).
+     * An average person’s footprint (grams per week).
 * The Pledges subsection contains the following:
-    * A horizontally scrollable list
-        * Each list item should contain a pledge title, an image icon representative of the pledge, a brief text description of the pledge and an “Accept” button.
-    * A drop down menu with the title of “View”.
+     * A horizontally scrollable list (default view: block).
+          * Each list item should contain a pledge title, an image icon representative of the pledge, a brief text description of the pledge and an “Accept” button.
+          * A vertically scrollable list (alternative view: list).
+               * Each list item should contain a pledge title, an image icon representative of the pledge, a brief text description of the pledge and an “Accept” button.
+     * A drop down menu with the title of “View” will allow the user to toggle the different views (block and list) for the pledges.
+* In mobile view: a back arrow should be placed at the top left corner of the screen.
 
 #### Functionality:
 * The average for the user’s location is collected from a third party dataset.
 * Calculating the user’s footprint:
-    * Each pledge is associated with a measurement representing the weight of plastic that will be saved per day if the pledge is taken. This information is stored in our database.
-    * For every complete day a user has active pledges, the plastic weight measurements of each pledge will be totaled.
-    * This total is subtracted from the average footprint. The resulting number is the user’s estimated footprint.
+     * Each pledge is associated with a measurement representing the weight of plastic that will be saved per day if the pledge is taken. This information is stored in our database.
+     * For every complete day a user has active pledges, the plastic weight measurements of each pledge will be totaled.
+     * This total is subtracted from the average footprint. The resulting number is the user’s estimated footprint.
 * Clicking on the View drop down menu will display two options, Block and List.
-* Clicking Block will display the pledges in a horizontally scrollable list.
-* Clicking List will display the pledges in a vertically scrollable list.
+     * Clicking Block will display the pledges in a horizontally scrollable list.
+     * Clicking List will display the pledges in a vertically scrollable list.
 * Clicking on the Accept button on a pledge will remove it from the Pledges list and add it to the list under Footprint / Active Pledges Screen.
 * If the user is logged in from multiple devices in different locations, then each device will have its corresponding location displayed separately.
+* For mobile view only:
+     * Clicking on the back arrow in the navigation bar should bring the user back to the Footprint Screen.
 
 #### Errors:
-* If the user does not allow the application to use their location, a message will be shown under the Location subsection with the text “Please enable location services to access this feature.”
+* If the user does not allow the application to use their location, a message will be shown under the Location subsection with the text “Please enable location services to access this feature.” The application will then be unable to access the user’s location and must perform without it.
+
+#### Page Access:
+* Only signed in users may access the information under this screen and will be redirected to the Sign In Screen if they’re not logged in.
+
 
 
 ### Footprint / Active Pledges Screen
-#### Features:
-* This section should contain a vertically scrollable list with clickable list items.
-* Each list item should contain the following:
-    * the name of the pledge
-    * an icon representing the pledge
-    * A short description of the pledge
-    * A “Share” button
-* When the user clicks on one of the list items a new window is opened and interaction with the rest of the page is disabled. It contains the following:
-    * Text saying “Are you sure you want to remove this pledge?”
-    * A “Delete” button
-* Clicking on this button will remove the selected pledge from the Active Pledges list and add it back to the Pledges list under the My Footprint sub-feature.
+
+Features:
+This section should contain a vertically scrollable list with clickable list items.
+Each list item should contain the following:
+the name of the pledge
+an icon representing the pledge
+a short description of the pledge
+a “Delete” button
+a “Share” button
+In mobile view: a back arrow should be placed at the top left corner of the screen.
 
 #### Functionality:
-* When the user clicks on one of the list items a new window is opened and interaction with the rest of the page is disabled. It contains the following:
-    * Text saying “Are you sure you want to remove this pledge?”
-    * A “Delete” button
-* Clicking on this button will remove the selected pledge from the Active Pledges list and add it back to the Pledges list under the My Footprint sub-feature.
+* When the user clicks on one of the list items’ “Delete” button, a new dialogue box is opened and interaction with the rest of the page is disabled. It contains the following:
+     * Text saying “Are you sure you want to remove this pledge?”
+     * A “Delete” button
+          * Clicking on this button will remove the selected pledge from the Active Pledges list and add it back to the Pledges list under the My Footprint sub-feature.
+     * A “Cancel” button
+          * Clicking on this button will cancel the action and remove the dialogue pop-up box off of the screen.
+* When the user clicks on one of the list items’ “Share” button, a new dialogue box is opened and interaction with the rest of the page is disabled. It will contain the following:
+     * Text saying “Which platforms do you want to share this pledge on?”
+     * A list of platforms including Facebook, Twitter, and text message.
+          * Clicking on any platform will redirect the user to that platform to confirm the message they will post, which will include the text: “I’m sharing my pledge name to help reduce plastic waste. Want to join me? *link to app*”
+* For mobile view only:
+     * Clicking on the back arrow in the navigation bar should bring the user back to the Footprint Screen.
+
+#### Page Access:
+* Only signed in users may access the information under this screen and will be redirected to the Sign In Screen if they’re not logged in.
+
 
 
 ### Quizzes Screen
 #### Features:
-* This section should contain a table with clickable buttons allowing access to different levels of quizzes
+* This section should contain a table with table cells that have clickable buttons allowing access to different levels of quizzes
 * Each button will contain the following information:
-    * The title of the quiz (e.g. “Level One Quiz”)
-    * An icon of a location pin + the scope of the quiz (e.g. “Global”)
-    * The ratio of questions answered correctly + “correct” if user has taken the quiz before and “Not Taken” if the user has not taken the quiz before
-    * An arrow pointing to the right
+     * The title of the quiz (e.g. “Level One Quiz”)
+     * An icon of a location pin + the scope of the quiz (e.g. “Global”)
+     * The ratio of questions answered correctly + “correct” if user has taken the quiz before and “Not Taken” if the user has not taken the quiz before
+     * An arrow pointing to the right to denote that the quiz can be clicked on.
 
 #### Functionality:
-* Clicking on a button (e.g. “Level One Quiz” button) should open up the corresponding Question Screen titled with the name of the quiz (e.g. “Level One Quiz”)
+* Clicking on a button (e.g. “Level One Quiz” button) should open up the corresponding Question Screen titled with the name of the quiz (e.g. “Level One Quiz”) and the questions associated with that particular quiz.
+
+#### Page Access:
+* Only signed in users may access the information under this screen and will be redirected to the Sign In Screen if they’re not logged in.
 
 
 ### Quizzes / Question Screen
+
 #### Features:
 * Each Question Screen should contain the following information:
-    * “Question” + current question number / total number of questions
-    * A text bubble containing the quiz question
-    * 3 buttons listed vertically, each containing a potential answer to the question, with only one being the correct answer
-    * A “Submit” button
-    * A back arrow should be placed at the top left corner of the screen
+     * “Question” + current question number / total number of questions.
+     * A text bubble containing the quiz question.
+     * 3 buttons listed vertically, each containing a potential answer to the question, with only one being the correct answer.
+     * A “Submit” button.
+* In mobile view: a back arrow should be placed at the top left corner of the screen.
 
 #### Functionality:
-* Clicking on the submit button should bring the user to the Answer Screen which will contain information relevant to the current question and the user’s answer
-* Only 1 out of the 3 answer buttons can be selected at a time
-* The selected button will be disabled and colored grey and the other buttons will still be enabled and brightly colored
-* The “Submit” button will be disabled and colored grey until an answer button is selected, upon which it will become enabled and brightly colored
-* Clicking on the back arrow should bring the user back to the Quizzes Screen
+* Clicking on the submit button should bring the user to the Answer Screen which will contain information relevant to the current question and the user’s answer and whether or not they were correct.
+* Only 1 out of the 3 answer buttons can be selected at a time, this way the user only submits one answer.
+* The selected button will be disabled and brightly colored and the other buttons will still be enabled and colored grey.
+* The “Submit” button will be disabled and colored grey until an answer button is selected, upon which it will become enabled and brightly colored.
+* For mobile view only:
+     * Clicking on the back arrow in the navigation bar should bring the user back to the Quizzes Screen.
 
 #### Failure:
-* Clicking on an answer button that is already selected will cause no change in the screen
-* Clicking on the “Submit” button when none of the answer buttons have been selected will cause no change in the screen
+* Clicking on an answer button that is already selected will cause no change in the screen.
+* Clicking on the “Submit” button when none of the answer buttons have been selected will cause no change in the screen.
+* Navigating outside of the quiz while taking it will cause the user will have to start back at the beginning if they wish to take the quiz again.
+
+#### Page Access:
+* Only signed in users may access the information under this screen and will be redirected to the Sign In Screen if they’re not logged in.
 
 
 ### Quizzes / Answer Screen
+
 #### Features:
 * The Answer Screen should contain the following information:
-    * “Correct!” if the user selected the correct answer and “Try Again!” if the user selected an incorrect answer
-    * The user’s answer + “is not the right answer” if the user selected an incorrect answer
-    * The correct answer
-    * A “Next” button
-    * A back arrow should be placed at the top left corner of the screen
-
+     * “Correct!” if the user selected the correct answer and “Try Again!” if the user selected an incorrect answer
+     * The user’s answer is always display, but “is not the right answer” is added if the user selected an incorrect answer.
+     * The correct answer.
+     * A “Next” button.
+* In mobile view: a back arrow should be placed at the top left corner of the screen.
 
 #### Functionality:
 * Clicking the “Next” button will take users to Question Screen containing the next question if there are additional questions in the quiz. If there are no more questions in the quiz, users will be taken to the Results Screen.
-* Clicking on the back arrow should bring the user back to the Quizzes Screen
+* For mobile view only:
+     * Clicking on the back arrow in the navigation bar should bring the user back to the Footprint Screen.
+
+#### Page Access:
+* Only signed in users may access the information under this screen and will be redirected to the Sign In Screen if they’re not logged in.
 
 
 ### Quizzes / Results Screen
+
 #### Features:
 * The Results Screen should contain the following information:
-    * “You got” + the number of questions the user answered correctly + “of” + the total number of questions + “questions correct!”
-    * A “Done” button
+     * “You got” + the number of questions the user answered correctly + “of” + the total number of questions + “questions correct!”
+     * A “Done” button.
 
 #### Functionality:
-* Clicking on the “Done” button will take users to the Quizzes Screen
+* Clicking on the “Done” button will take users to the Quizzes Screen to view more quizzes.
+
+#### Page Access:
+* Only signed in users may access the information under this screen and will be redirected to the Sign In Screen if they’re not logged in.
+
 
 
 ### User Profile
 #### Features:
 * The user profile should contain the following components:
-    * An image of the user (default user icon is displayed instead if the user has not added their photo)
-    * Username
-    * User location (City, State or City, Country)
-    * Current footprint measurement
-    * Number of pledges signed
-    * A “Settings” button on the top right corner (represented as the gear icon)
+     * An image of the user (default user icon is displayed instead if the user has not added their photo)
+     * Username
+     * User location (City, State or City, Country)
+     * User Level
+     * Current footprint measurement
+     * Number of pledges signed
+     * A “Settings” button on the top right corner (represented as the gear icon)
+
+#### Page Access:
+* Only signed in users may access the information under this screen and will be redirected to the Sign In Screen if they’re not logged in.
+
 
 
 ### User Profile / Settings
+
 #### Features:
 * The settings feature should contain the following fields:
-    * An image of the user (default user icon is displayed instead if the user has not added their photo)
-    * Username
-    * User location (City, State or City, Country)
-    * User Email
-    * User Phone Number
-    * A back button (displayed as an arrow on the top left)
-    * A “Save” button
+     * An image of the user (default user icon is displayed instead if the user has not added their photo)
+     * Username
+     * User location (City, State or City, Country)
+     * User Email
+     * User Phone Number
+     * A back button (displayed as an arrow on the top left)
+     * A “Save” button
 
 #### Functionality:
 * Each of the fields listed above should be clickable.
@@ -445,15 +555,17 @@ If a user is not signed in, there will be no tab bars visible elsewhere in the a
 #### Errors:
 * An error occurs when the user tries to enter invalid information.
 * When an error occurs, an error message will be displayed below the user information.
-    * The message should say “Error: The following fields are invalid: “
-    * A list of the fields that are invalid
-    * A brief explanation as to why it is invalid (i.e. "Username is not available")
+     * The message should say “Error: The following fields are invalid: “
+     * A list of the fields that are invalid
+     * A brief explanation as to why it is invalid
 * Invalid information includes:
-    * A username that is already in use
-    * An email address that is already in use
-    * A badly formatted email address (should be in a format like name@domainname.edu)
-    * Username left blank
+     * A username that is already in use
+     * An email address that is already in use
+     * A badly formatted email address (should be in a format like name@domainname.edu)
+     * Username left blank
 
+#### Page Access:
+* Only signed in users may access the information under this screen and will be redirected to the Sign In Screen if they’re not logged in.
 
 ### Definitions
 * Footprint
