@@ -2,8 +2,8 @@
 
 ### General
 * The application should automatically be displayed to fit the screen with correct dimensions on both desktop and mobile platforms.
-* * The user is considered to be using a mobile device if their screen width is less than or equal to 700 px.
-* * The user is considered to be using a desktop device if their screen width is more than 700 px.
+     * The user is considered to be using a mobile device if their screen width is less than or equal to 700 px.
+     * The user is considered to be using a desktop device if their screen width is more than 700 px.
 * Has a database that stores user information and credentials that the application can securely access when making requests.
 * The User Profile is always accessible via the user icon on the top right corner.
 
