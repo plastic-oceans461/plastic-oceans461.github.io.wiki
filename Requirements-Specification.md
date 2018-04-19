@@ -1,5 +1,7 @@
 # Plastic Oceans Requirements Specification
 
+[Link to our Google document](https://docs.google.com/document/d/1Q80rQk6dJSGOAmR40y1QH9cfh5pEuN0Yd9d1vPFLRlM/edit?usp=sharing) that formats the following in tables for greater readability.
+
 ### General
 * The application should automatically be displayed to fit the screen with correct dimensions on both desktop and mobile platforms.
      * The user is considered to be using a mobile device if their screen width is less than or equal to 700 px.
