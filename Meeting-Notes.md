@@ -29,16 +29,20 @@ Attendees: Lisa, Alexis, Vanessa, Jane
 * Finish writing up design rationale
 * Finish design sketches
 
-#April 18, 2018
+
+***
+
+
+# April 18, 2018
 Attendees: Lisa, Alexis, Vanessa, Jane
 
-##Agenda
+## Agenda
 * Review the main components we want to remove from our application
 * Walk through application and note any more components we can remove
 * Finish writing up requirements specification
 * Final check for precision, verifiability, conflicts, completeness in requirements specification 
 
-##Summary of Discussions
+## Summary of Discussions
 * Components to remove/modify
     * We decided to remove several components in order to make our application less complicated. 
     * We decided to remove the timeline tab in the discovery section, the trending section, and the action section.
@@ -47,12 +51,12 @@ Attendees: Lisa, Alexis, Vanessa, Jane
     * We decided to reorganize our requirements specification into different screens.
     * We included a definitions section and made the tabs bar and the navigation bar into their own separate sections.
 
-##Accomplishments
+## Accomplishments
 * Completed requirements specification - Jane, Vanessa, Lisa, Alexis
 
-##Problems
+## Problems
 * Which sites are we scraping our data from?
 
-##TODO list
+## TODO list
 * Redraw the screens we changed and add them to the document
 
