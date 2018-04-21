@@ -17,13 +17,17 @@
 
 ### Opening Screen
 #### Features:
-* This screen contains two buttons:
+* This screen contains two buttons  (**see Figure 2**):
     * Sign Up Button - Takes the user to the Sign Up Screen
     * Sign In Button - Takes the user to the Sign In Screen
 
 #### Page Access:
-A user who is already signed in should not be able to access this screen and should instead be redirected to the Discover screen.
+A user who is already signed in should not be able to access this screen and should instead be redirected to the Discovery screen.
 
+<p align="middle">
+<a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/New%20Opening.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/New%20Opening.jpeg" hspace="10" width="250px"/></a>
+</p>
+<p><em><b>Figure 2.</b> What the user sees when they first open the application.</em></p>
 
 ### Sign Up Screen
 #### Features: 
@@ -38,6 +42,7 @@ A user who is already signed in should not be able to access this screen and sho
 * Each text field has a corresponding label that denotes what type of information the text field accepts.
 * Submit button that allows a new user to submit their form data to the database to be stored (initially shown as greyed out and disabled).
 * “Already have an account?” link will be listed below the sign up form and submit button that gives the user the option to navigate to the Sign In Screen if they already have an account.
+* **See Figure 3 for an in-depth look at the design details.**
 
 #### Functionality: 
 * Users will be able to interact with all text fields and supply their information to satisfy the requirements outlined in the errors section below. Once they’re finished filling out the form, they will be able to interact with the submit button in order to submit their information. 
@@ -61,15 +66,19 @@ A user who is already signed in should not be able to access this screen and sho
 * Password confirmation text field does not match password text field.
 
 #### Submit Success: 
-* A new user should be able to create new account when they press the submit button and all required text fields specified above have been filled out following our specified criteria. The user will be redirected to the Discover screen after submitting the form.
+* A new user should be able to create new account when they press the submit button and all required text fields specified above have been filled out following our specified criteria. The user will be redirected to the Discovery screen after submitting the form.
 
 #### Submit Failure: 
 * A user will not be able to create an account if the sign up form contains any of the errors listed above. Errors must be fixed in order to successfully submit the form. 
 * If errors occur with the content they are entering in the text fields, an appropriate error should be displayed below the text field in a darker red font color and a smaller font size. This error text should be a real-time update and be displayed as the user types without the need to click submit to see the errors. 
 
 #### Page Access:
-* Signed in users cannot access the sign up form and will be redirected to the Discover screen instead.
+* Signed in users cannot access the sign up form and will be redirected to the Discovery screen instead.
 
+<p align="middle">
+<a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/Sign%20Up.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/Sign%20Up.jpeg" hspace="10" width="250px"/></a>
+</p>
+<p><em><b>Figure 3.</b> The sign up form for our application.</em></p>
 
 ### Sign In Screen
 #### Features: 
@@ -80,6 +89,7 @@ A user who is already signed in should not be able to access this screen and sho
 * Submit button (initially shown as grey and disabled) with the label “submit”.
 * “Forgot your password?” link below the sign in form allows a user to reset their password if they forgot it.
 * “Don’t have an account?” link will be listed below the sign up form and submit button that gives the user the option to navigate to the Sign Up Screen if they don’t have an account.
+* **See Figure 3 for an in-depth look at the design details.**
 
 #### Functionality: 
 * Users will be able to interact with all text fields and supply their information to satisfy the requirements outlined in the errors section below. Once they’re finished filling out the form, they will be able to interact with the submit button in order to submit their information. 
@@ -92,7 +102,7 @@ A user who is already signed in should not be able to access this screen and sho
 * Password text field is left blank.
 
 #### Success: 
-* Users who supply the correct email address and password will be able to sign into our application. As soon as the submit button is clicked, the system should find the appropriate data and log the user in with their relevant information displayed throughout the website. The user will be redirected to the Discover screen after submitting the form.
+* Users who supply the correct email address and password will be able to sign into our application. As soon as the submit button is clicked, the system should find the appropriate data and log the user in with their relevant information displayed throughout the website. The user will be redirected to the Discovery screen after submitting the form.
 
 #### Failure: 
 * Users who supply the incorrect login credentials or who fill out the form incorrectly will not be able to sign into our application.
@@ -100,8 +110,12 @@ A user who is already signed in should not be able to access this screen and sho
 * To protect privacy, if either the email is invalid or password is incorrect, it will display a generic error that one of the fields is incorrect to prevent users from trying to guess someone’s password or email.
 
 #### Page Access:
-Signed in users cannot access the sign in form and will be redirected to the Discover Screen instead.
+Signed in users cannot access the sign in form and will be redirected to the Discovery Screen instead.
 
+<p align="middle">
+<a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/Sign%20In.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/Sign%20In.jpeg" hspace="10" width="250px"/></a>
+</p>
+<p><em><b>Figure 4.</b> The sign in form for our application.</em></p>
 
 ### Logout Screen
 #### Features: 
@@ -122,7 +136,6 @@ Signed in users cannot access the sign in form and will be redirected to the Dis
 * Signed out users cannot access the logout screen and will be redirected to the sign up form instead. 
 
 
-
 ### Forgot Password Screen
 #### Features:
 * Should contain 2 text fields:
@@ -130,6 +143,7 @@ Signed in users cannot access the sign in form and will be redirected to the Dis
 * Email text field
 * Both of the text fields do not require input, but the user must provide input to at least one of the fields in order to submit a lost password request. 
 * Submit button (initially shown as grey and disabled).
+* **See Figure 5 for a more in-depth look of the design details.**
 
 #### Functionality: 
 * With one of the fields filled out of their choosing, the submit button will be enabled and once the user clicks it, they will then be sent an email with a link to reset their password.
@@ -145,6 +159,10 @@ Signed in users cannot access the sign in form and will be redirected to the Dis
 * Users who supply the incorrect credentials or fill out the form incorrectly will not receive an email and will be unable to reset their password.
 * If errors occur with the content they are entering in the text fields, an appropriate error should be displayed below the text field in a darker red font color and a smaller font size. This error text should be a real-time update and be displayed as the user types without the need to click submit to see the errors. 
  
+<p align="middle">
+<a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/Forgot%20Password.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/Forgot%20Password.jpeg" hspace="10" width="250px"/></a>
+</p>
+<p><em><b>Figure 5.</b> What a user will see when they forgot their password.</em></p>
 
 ### Reset Password Screen
 #### Features:
@@ -173,7 +191,10 @@ Signed in users cannot access the sign in form and will be redirected to the Dis
 #### Page Access: 
 * This page cannot be accessed by users who do not already have an account or who are not logged in; they will be redirected to the Sign In Screen.
 
-
+<p align="middle">
+<a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/Reset%20Password.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/Reset%20Password.jpeg" hspace="10" width="250px"/></a>
+</p>
+<p><em><b>Figure 6.</b> What the screen looks like when a user resets their password.</em></p>
 
 ### Navigation Bar
 #### Features:
@@ -182,16 +203,15 @@ Signed in users cannot access the sign in form and will be redirected to the Dis
      * “Footprint” + Footprint Icon
      * “Quizzes” + Question Mark Icon
 * The navigation bar should be displayed fixed across the screen, changing depending on the type of device that is used:
-     * Desktop view: the navigation bar will be displayed across the top of the screen and will responsively resize with the screen resolution to always remain visible.
+     * Desktop view: the navigation bar will be displayed across the top of the screen and will responsively resize with the screen resolution to always remain visible (**see Figure 1.b**).
           * A hamburger menu icon will also be displayed in the left corner of the navigation bar, before the name “Plastic Oceans,” to display a sub menu that includes links to the current user’s profile and account settings as well as a button to log out of the application.
           * This navigation bar replaces the mobile navigation bar when the width of the current screen becomes bigger than 700 px.
-     * Mobile view: the navigation bar will be displayed across the bottom
+     * Mobile view: the navigation bar will be displayed across the bottom (**see Figure 1.a**).
           * Additionally, this view will have a top bar, that is fixed, that includes the page title (either Discovery, Footprint, or Quizzes) along with a user icon (simple icon of a person) aligned to the right that links to the user’s profile information.
                * There will also be a “back” icon in the left hand corner of this bar that will redirect the current user to the previous screen they were on. 
           * This navigation bar replaces the desktop navigation bar when the width of the current screen becomes smaller than or equal to 700 px.
 * The desktop navigation bar should accommodate at maximum 3 links that are right aligned with the Plastic Oceans logo left aligned.
 * The mobile navigation bar should accommodate at maximum 3 tabs that are equally spaced within the bar.
-
 
 #### Functionality:
 * The section the user is currently viewing should be a darker color on the navigation bar than the other sections, indicating that section has been selected. 
@@ -200,7 +220,7 @@ Signed in users cannot access the sign in form and will be redirected to the Dis
      * Clicking on the Footprint button will take you to the Footprint Screen.
      * Clicking on the Quizzes button will take you to the Quizzes Screen.
 * If a user clicks on a tab that they’re already viewing, the user will then be redirected to the home page of that tab:
-     * Discover tab: this page will be the table view of the list of maps that the user can choose from to view.
+     * Discovery tab: this page will be the table view of the list of maps that the user can choose from to view.
      * Footprint tab: this page will be the signed in user’s footprint, which includes the details about their current footprint, their average footprint, and their active pledges.
      * Quizzes tab: this page will be the table view of the list of quizzes that are currently available for the user to take.
 
@@ -219,7 +239,6 @@ Signed in users cannot access the sign in form and will be redirected to the Dis
           * Clicking on any of the three links in the navigation bar will immediately redirect the user to the Sign In Screen, prompting the user to sign in before viewing content.
 * If a user signs out and happens to leave another tab open where it “looks” like they’re still logged in, they will be redirected to the sign in page if they try to interact with ANY element on the page. The appropriate buttons will be displayed in their navigation bar or hamburger menu as outlined above. 
 
-
 #### Access: 
 * The Discovery, Footprint, and Quizzes tabs are only visible when users are signed in.
 * The Sign Up and Sign in tabs are only visible when users are signed out.
@@ -227,14 +246,14 @@ Signed in users cannot access the sign in form and will be redirected to the Dis
 
 ### Tabs Bar
 #### Features:
-    * Each tabs bar will contain always contain at maximum 2 tabs displayed horizontally across the page with their specific headings. These are equally spaced within the bar.
+* Each tabs bar will contain always contain at maximum 2 tabs displayed horizontally across the page with their specific headings. These are equally spaced within the bar (**see Figure ? & Figure ? for examples of the Tabs Bar**).
 
 #### Functionality:
 * When a tab is clicked, the corresponding component will open up below the tab
 * The currently selected tab should be indicated with a small arrow below it.
 * The tab the user is currently on will be disabled, preventing users from navigating to the tab they are already on. The other tab will remain enabled. 
 * Details for how each tab bar functions is provided in the functionality of those respective screens in their respective tables below. These tab bars are located on the following pages:
-     * Individual map pages that a user views after clicking on a particular map from the Discover Screen’s homepage table. 
+     * Individual map pages that a user views after clicking on a particular map from the Discovery Screen’s homepage table. 
      * The Footprint Screen’s home page.
 
 #### Success: 
@@ -260,7 +279,7 @@ Signed in users cannot access the sign in form and will be redirected to the Dis
 #### Page Access:
 * Only signed in users may access the information under this screen and will be redirected to the Sign In Screen if they’re not logged in.
 
-### Discover / Ocean Gyres Screen
+### Discovery / Ocean Gyres Screen
 #### Features:
 * This section should contain a scrollable world map zoomed into a general location centered over the Pacific Ocean, as this contains the largest garbage patch.
 * There should be 5 clickable garbage patches in the ocean, which are represented by small icons of plastic debris inside dotted ovals:
@@ -279,12 +298,12 @@ Signed in users cannot access the sign in form and will be redirected to the Dis
      * “Details” button.
 * Clicking on the “Details” button will open up a Garbage Patch Screen titled with the name and information of the corresponding garbage patch.
 * For mobile view only:
-     * Clicking on the back arrow in the navigation bar should bring the user back to the Discover Screen.    
+     * Clicking on the back arrow in the navigation bar should bring the user back to the Discovery Screen.    
 
 #### Page Access:
 * Only signed in users may access the information under this screen and will be redirected to the Sign In Screen if they’re not logged in.
 
-### Discover / Ocean Gyres / Garbage Patch Screen
+### Discovery / Ocean Gyres / Garbage Patch Screen
 
 #### Features:
 * This sections should contain a Tabs Bar with 2 clickable tabs allowing access to different subfeatures:
@@ -302,14 +321,14 @@ Signed in users cannot access the sign in form and will be redirected to the Dis
 * Clicking on the “Effects” tab will show the effects of the specific garbage patch selected by the user. The image above the Tabs Bar remains the same.
      * “Effects” tab becomes disabled when clicked on and the “Facts” tab becomes enabled.
 * For mobile view only:
-     * Clicking on the back arrow in the navigation bar should bring the user back to the Discover / Ocean Gyres Screen.
+     * Clicking on the back arrow in the navigation bar should bring the user back to the Discovery / Ocean Gyres Screen.
 * If a user selects the same tab in the Tabs Bar that they’ve already selected, the page does not refresh.
 
 #### Page Access:
 * Only signed in users may access the information under this screen and will be redirected to the Sign In Screen if they’re not logged in.
 
 
-### Discover / Ocean Gyres / Garbage Patch / Facts Screen
+### Discovery / Ocean Gyres / Garbage Patch / Facts Screen
 #### Features:
 * This section should contain textual facts about the corresponding garbage patch as well as pictures. These are pulled from government websites such as the National Oceanic and Atmospheric Association and displayed in a list-style.
      * Facts retrieved from: https://marinedebris.noaa.gov/discover-issue
@@ -322,7 +341,7 @@ Signed in users cannot access the sign in form and will be redirected to the Dis
 
 
 
-### Discover / Ocean Gyres / Garbage Patch / Effects Screen
+### Discovery / Ocean Gyres / Garbage Patch / Effects Screen
 #### Features:
 * This section should contain textual facts about the corresponding garbage patch as well as pictures. These are pulled from government websites such as the National Oceanic and Atmospheric Association and displayed in a list-style.
 * Effects retrieved from: https://marinedebris.noaa.gov/discover-issue
@@ -335,7 +354,7 @@ Signed in users cannot access the sign in form and will be redirected to the Dis
 
 
 
-### Discover / Marine Debris Screen
+### Discovery / Marine Debris Screen
 #### Features:
 * This section should contain a scrollable world map.
 * The shorelines of countries should be lined with clickable circles containing numbers denoting the total number of plastics that have been collected from the respective area along the shoreline.
@@ -349,7 +368,7 @@ Functionality:
      * A “Close” button
 * Clicking the close button in the tooltip will close the tooltip.
 * For mobile view only:
-     * Clicking on the back arrow in the navigation bar should bring the user back to the Discover Screen.
+     * Clicking on the back arrow in the navigation bar should bring the user back to the Discovery Screen.
 
 #### Page Access:
 * Only signed in users may access the information under this screen and will be redirected to the Sign In Screen if they’re not logged in.
@@ -392,8 +411,9 @@ Functionality:
 
 #### Functionality:
 * The average for the user’s location is collected from a third party dataset.
-* Calculating the user’s footprint:
-     * Each pledge is associated with a measurement representing the weight of plastic that will be saved per day if the pledge is taken. This information is stored in our database.
+* Calculating the user’s footprint when the user accepts a pledge:
+     * Each pledge is associated with a measurement representing the weight of plastic that will be saved per day if the pledge is taken. This information is stored in our database (Figure of pop up box).
+         * After accepting a pledge, a user can chose to share their pledge on social media. 
      * For every complete day a user has active pledges, the plastic weight measurements of each pledge will be totaled.
      * This total is subtracted from the average footprint. The resulting number is the user’s estimated footprint.
 * Clicking on the View drop down menu will display two options, Block and List.
@@ -414,15 +434,15 @@ Functionality:
 
 ### Footprint / Active Pledges Screen
 
-Features:
-This section should contain a vertically scrollable list with clickable list items.
-Each list item should contain the following:
-the name of the pledge
-an icon representing the pledge
-a short description of the pledge
-a “Delete” button
-a “Share” button
-In mobile view: a back arrow should be placed at the top left corner of the screen.
+####Features:
+* This section should contain a vertically scrollable list with clickable list items.
+* Each list item should contain the following:
+* the name of the pledge
+* an icon representing the pledge
+* a short description of the pledge
+* a “Delete” button
+* a “Share” button
+* In mobile view: a back arrow should be placed at the top left corner of the screen.
 
 #### Functionality:
 * When the user clicks on one of the list items’ “Delete” button, a new dialogue box is opened and interaction with the rest of the page is disabled. It contains the following:
@@ -541,12 +561,16 @@ In mobile view: a back arrow should be placed at the top left corner of the scre
 #### Features:
 * The settings feature should contain the following fields:
      * An image of the user (default user icon is displayed instead if the user has not added their photo)
+     * First Name
+     * Last Name
      * Username
      * User location (City, State or City, Country)
      * User Email
-     * User Phone Number
+     * Password
+     * Confirm password
      * A back button (displayed as an arrow on the top left)
      * A “Save” button
+     * A "Logout" button
 
 #### Functionality:
 * Each of the fields listed above should be clickable.
@@ -558,6 +582,7 @@ In mobile view: a back arrow should be placed at the top left corner of the scre
 * When the “Save” button is clicked, the new information will be updated in the user database
 * A pop up window will be displayed confirming to the user that their information has been saved.
 * A button with the text “Back to Profile” will be on the pop up window, which will take the user back to their updated profile when clicked.
+* When the "Logout" button is clicked, the user's session will be terminated in the device that they're using and will be logged out.
 
 #### Errors:
 * An error occurs when the user tries to enter invalid information.
@@ -569,7 +594,17 @@ In mobile view: a back arrow should be placed at the top left corner of the scre
      * A username that is already in use
      * An email address that is already in use
      * A badly formatted email address (should be in a format like name@domainname.edu)
-     * Username left blank
+     * Username text field is left blank.
+     * Username is already in use (check against database of user data)
+     * First name is left blank
+     * First name text field contains numbers.
+     * Last name text field contains numbers.
+     * Password is left blank
+     * Password is not at least 8 characters
+     * Password text field input has fewer than 8 characters.
+     * Password text field is left blank.
+     * Password confirmation text field is left blank.
+     * Password confirmation text field does not match password text field.
 
 #### Page Access:
 * Only signed in users may access the information under this screen and will be redirected to the Sign In Screen if they’re not logged in.
