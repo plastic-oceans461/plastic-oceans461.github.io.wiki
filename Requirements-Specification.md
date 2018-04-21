@@ -4,11 +4,16 @@
 
 ### General
 * The application should automatically be displayed to fit the screen with correct dimensions on both desktop and mobile platforms.
-     * The user is considered to be using a mobile device if their screen width is less than or equal to 700 px.
-     * The user is considered to be using a desktop device if their screen width is more than 700 px.
+     * The user is considered to be using a mobile device if their screen width is less than or equal to 700 px (**see Figure 1.a**).
+     * The user is considered to be using a desktop device if their screen width is more than 700 px (**see Figure 1.b**).
 * Has a database that stores user information and credentials that the application can securely access when making requests.
 * The User Profile is always accessible via the user icon on the top right corner.
 
+<p align="middle">
+<a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/New%20Mobile.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/New%20Mobile.jpeg" hspace="10" width="250px"/></a>
+<a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/New%20Web.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/New%20Web.jpeg" hspace="10" height="250px"/></a>
+</p>
+<p><em><b>Figure 1.a & 1.b.</b> Mobile view versus the desktop view of our application. All key navigation is present in both views.</em></p>
 
 ### Opening Screen
 #### Features:
