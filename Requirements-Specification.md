@@ -279,6 +279,8 @@ Signed in users cannot access the sign in form and will be redirected to the Dis
 #### Page Access:
 * Only signed in users may access the information under this screen and will be redirected to the Sign In Screen if they’re not logged in.
 
+<img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/FullSizeRender-25.jpeg">
+
 ### Discovery / Ocean Gyres Screen
 #### Features:
 * This section should contain a scrollable world map zoomed into a general location centered over the Pacific Ocean, as this contains the largest garbage patch.
