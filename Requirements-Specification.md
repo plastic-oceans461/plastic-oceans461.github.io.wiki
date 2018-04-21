@@ -120,8 +120,8 @@ Signed in users cannot access the sign in form and will be redirected to the Dis
 ### Logout Screen
 #### Features: 
 * An enabled button that has a label of “logout”.
-     * Desktop view: displayed as the last item in the hamburger menu for easy access.
-     * Mobile view: displayed as the last item within the settings page as mobile users rarely log out of their applications. 
+     * Desktop view: displayed as the last item in the hamburger menu for easy access (**see Figure 1.b**).
+     * Mobile view: displayed as the last item within the settings page as mobile users rarely log out of their applications (**see Figure 20.a**). 
 
 #### Functionality: 
 * Once the logout button is clicked the user is then redirected to the sign in screen and the user is no longer logged in our application.
@@ -246,7 +246,7 @@ Signed in users cannot access the sign in form and will be redirected to the Dis
 
 ### Tabs Bar
 #### Features:
-* Each tabs bar will contain always contain at maximum 2 tabs displayed horizontally across the page with their specific headings. These are equally spaced within the bar (**see Figure ? & Figure ? for examples of the Tabs Bar**).
+* Each tabs bar will contain always contain at maximum 2 tabs displayed horizontally across the page with their specific headings. These are equally spaced within the bar (**see Figures 9 & Figures 15 for examples of the Tabs Bar**).
 
 #### Functionality:
 * When a tab is clicked, the corresponding component will open up below the tab
@@ -493,12 +493,12 @@ Functionality:
 <p align="middle">
 <a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/FullSizeRender-24.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/FullSizeRender-24.jpeg" hspace="10" width="250px"/></a>
 </p>
-<p><em><b>Figure 14</b> The screen shown after a user completes a quiz. Reveals how many questions they got right out of the total number they answered.</em></p>
+<p><em><b>Figure 14.</b> The screen shown after a user completes a quiz. Reveals how many questions they got right out of the total number they answered.</em></p>
 
 ### Footprint Screen
 
 #### Features: 
-* This section should contain a Tabs Bar with 2 clickable tabs allowing access to different sub-features:
+* This section should contain a Tabs Bar with 2 clickable tabs allowing access to different sub-features (**see Figure 15.a & 15.b**):
      * “My Footprint”
      * “Active Pledges”
 
@@ -512,10 +512,15 @@ Functionality:
 #### Page Access:
 * Only signed in users may access the information under this screen and will be redirected to the Sign In Screen if they’re not logged in.
 
+<p align="middle">
+<a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/footprint-blockview.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/footprint-blockview.jpeg" hspace="10" width="250px"/></a>
+<a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/footprint-listview.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/footprint-listview.jpeg" hspace="10" width="250px"/></a>
+</p>
+<p><em><b>Figure 15.a & 15.b.</b> The screen shown when a user clicks on the "Footprint" tab. The screen is split into two sections, location and pledges, where the pledges can be viewed in two different ways: block (15.a) and list (15.b). No matter the view, all of the same infomation is displayed.</em></p>
 
 ### Footprint / My Footprint Screen
 #### Features:
-* This section contains the following subsections:
+* This section contains the following subsections (**see Figure 15.a & 15.b**):
      * Location
      * Pledges
 * The Location subsection contains the following:
@@ -523,9 +528,9 @@ Functionality:
      * A measurement of the user’s footprint calculated based off of the pledges that they sign (grams per week).
      * An average person’s footprint (grams per week).
 * The Pledges subsection contains the following:
-     * A horizontally scrollable list (default view: block).
+     * A horizontally scrollable list (default view: block) [**see Figure 15.a**].
           * Each list item should contain a pledge title, an image icon representative of the pledge, a brief text description of the pledge and an “Accept” button.
-          * A vertically scrollable list (alternative view: list).
+          * A vertically scrollable list (alternative view: list) [**see Figure 15.b**].
                * Each list item should contain a pledge title, an image icon representative of the pledge, a brief text description of the pledge and an “Accept” button.
      * A drop down menu with the title of “View” will allow the user to toggle the different views (block and list) for the pledges.
 * In mobile view: a back arrow should be placed at the top left corner of the screen.
@@ -533,13 +538,13 @@ Functionality:
 #### Functionality:
 * The average for the user’s location is collected from a third party dataset.
 * Calculating the user’s footprint when the user accepts a pledge:
-     * Each pledge is associated with a measurement representing the weight of plastic that will be saved per day if the pledge is taken. This information is stored in our database (Figure of pop up box).
-         * After accepting a pledge, a user can chose to share their pledge on social media. 
+     * Each pledge is associated with a measurement representing the weight of plastic that will be saved per day if the pledge is taken. This information is stored in our database (**see Figure 16**).
+         * After accepting a pledge, a user can chose to share their pledge on social media (**see Figure 17.a & 17.b**). 
      * For every complete day a user has active pledges, the plastic weight measurements of each pledge will be totaled.
      * This total is subtracted from the average footprint. The resulting number is the user’s estimated footprint.
 * Clicking on the View drop down menu will display two options, Block and List.
-     * Clicking Block will display the pledges in a horizontally scrollable list.
-     * Clicking List will display the pledges in a vertically scrollable list.
+     * Clicking Block will display the pledges in a horizontally scrollable list (**see Figure 15.a**).
+     * Clicking List will display the pledges in a vertically scrollable list (**see Figure 15.b**).
 * Clicking on the Accept button on a pledge will remove it from the Pledges list and add it to the list under Footprint / Active Pledges Screen.
 * If the user is logged in from multiple devices in different locations, then each device will have its corresponding location displayed separately.
 * For mobile view only:
@@ -552,26 +557,37 @@ Functionality:
 * Only signed in users may access the information under this screen and will be redirected to the Sign In Screen if they’re not logged in.
 
 
+<p align="middle">
+<a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/footprint-pickwaste.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/footprint-pickwaste.jpeg" hspace="10" width="250px"/></a>
+</p>
+<p><em><b>Figure 16.</b> The screen shown the is what is displayed as soon as a user accepts a pledge. They must then indicate how much waste they think they will avoid by taking that pledge.</em></p>
+
+<p align="middle">
+<a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/footprint-accept.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/footprint-accept.jpeg" hspace="10" width="250px"/></a>
+<a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/footprint-%20share.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/footprint-%20share.jpeg" hspace="10" width="250px"/></a>
+</p>
+<p><em><b>Figure 17.a & 17.b.</b> The screen shown occurs when a user is done inputting how much waste they will avoid. Once the pledge is accepted, they can choose to share it (17.a). By clicking on share (17.b), they can chose what social media platforms to share their accepted pledge to.</em></p>
+
 ### Footprint / Active Pledges Screen
 
 ####Features:
-* This section should contain a vertically scrollable list with clickable list items.
+* This section should contain a vertically scrollable list with clickable list items (**see Figure 18.a**).
 * Each list item should contain the following:
-* the name of the pledge
-* an icon representing the pledge
-* a short description of the pledge
-* a “Delete” button
-* a “Share” button
-* In mobile view: a back arrow should be placed at the top left corner of the screen.
+    * the name of the pledge
+    * an icon representing the pledge
+    * a short description of the pledge
+    * a “Delete” button
+    * a “Share” button
+    * In mobile view: a back arrow should be placed at the top left corner of the screen.
 
 #### Functionality:
-* When the user clicks on one of the list items’ “Delete” button, a new dialogue box is opened and interaction with the rest of the page is disabled. It contains the following:
+* When the user clicks on one of the list items’ “Delete” button, a new dialogue box is opened and interaction with the rest of the page is disabled. It contains the following (**see Figure 18.b**):
      * Text saying “Are you sure you want to remove this pledge?”
      * A “Delete” button
           * Clicking on this button will remove the selected pledge from the Active Pledges list and add it back to the Pledges list under the My Footprint sub-feature.
      * A “Cancel” button
           * Clicking on this button will cancel the action and remove the dialogue pop-up box off of the screen.
-* When the user clicks on one of the list items’ “Share” button, a new dialogue box is opened and interaction with the rest of the page is disabled. It will contain the following:
+* When the user clicks on one of the list items’ “Share” button, a new dialogue box is opened and interaction with the rest of the page is disabled. It will contain the following (**see Figure 17.b**):
      * Text saying “Which platforms do you want to share this pledge on?”
      * A list of platforms including Facebook, Twitter, and text message.
           * Clicking on any platform will redirect the user to that platform to confirm the message they will post, which will include the text: “I’m sharing my pledge name to help reduce plastic waste. Want to join me? *link to app*”
@@ -582,9 +598,15 @@ Functionality:
 * Only signed in users may access the information under this screen and will be redirected to the Sign In Screen if they’re not logged in.
 
 
+<p align="middle">
+<a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/footprint-active.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/footprint-active.jpeg" hspace="10" width="250px"/></a>
+<a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/footprint-confirm%20delete.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/footprint-confirm%20delete.jpeg" hspace="10" width="250px"/></a>
+</p>
+<p><em><b>Figure 18.a & 18.b.</b> The screen shown after clicking on the "Active Pledges" tab. Also shows the dialogue box that pops up when a user attempts to delete a pledge.</em></p>
+
 ### User Profile
 #### Features:
-* The user profile should contain the following components:
+* The user profile should contain the following components (**see Figure 19**):
      * An image of the user (default user icon is displayed instead if the user has not added their photo)
      * Username
      * User location (City, State or City, Country)
@@ -596,11 +618,15 @@ Functionality:
 #### Page Access:
 * Only signed in users may access the information under this screen and will be redirected to the Sign In Screen if they’re not logged in.
 
+<p align="middle">
+<a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/profile-main.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/profile-main.jpeg" hspace="10" width="250px"/></a>
+</p>
+<p><em><b>Figure 19.</b> This is what a user's profile looks like. It displays their user name, location, and level. Additionally, their footprint and number of active pledges are shown.</em></p>
 
 ### User Profile / Settings
 
 #### Features:
-* The settings feature should contain the following fields:
+* The settings feature should contain the following fields (**see Figure 20.a**):
      * An image of the user (default user icon is displayed instead if the user has not added their photo)
      * First Name
      * Last Name
@@ -620,8 +646,8 @@ Functionality:
 * When the back button is clicked, the user will be brought back to their User Profile and none of their changes will be updated in the user database.
 
 #### Success:
-* When the “Save” button is clicked, the new information will be updated in the user database
-* A pop up window will be displayed confirming to the user that their information has been saved.
+* When the “Save” button is clicked, the new information will be updated in the user database.
+* A pop up window will be displayed confirming to the user that their information has been saved (**see Figure 20.b**).
 * A button with the text “Back to Profile” will be on the pop up window, which will take the user back to their updated profile when clicked.
 * When the "Logout" button is clicked, the user's session will be terminated in the device that they're using and will be logged out.
 
@@ -649,6 +675,12 @@ Functionality:
 
 #### Page Access:
 * Only signed in users may access the information under this screen and will be redirected to the Sign In Screen if they’re not logged in.
+
+<p align="middle">
+<a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/profile-settings.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/profile-settings.jpeg" hspace="10" width="250px"/></a>
+<a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/profile-settingsconfirm.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/profile-settingsconfirm.jpeg" hspace="10" width="250px"/></a>
+</p>
+<p><em><b>Figure 20.a & 20.b.</b> The settings for a profile contains all of the information from their initial signup that can be edited whenever the user chooses to. A popup box will occur (20.b) when the user saves their settings, alerting them that their information has been successfully updated.</em></p>
 
 ### Definitions
 * Footprint
