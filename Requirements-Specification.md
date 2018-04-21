@@ -271,6 +271,7 @@ Signed in users cannot access the sign in form and will be redirected to the Dis
      * “Ocean Gyres”
      * “Marine Debris”
 * When entering the Discovery Screen, neither button should be selected and a world map should be displayed above the table view.
+* **See Figure 7 for a more in-depth look of the design details.**
 
 #### Functionality:
 * Clicking on the “Ocean Gyres” button should redirect the user to the Ocean Gyres Screen.
@@ -279,7 +280,10 @@ Signed in users cannot access the sign in form and will be redirected to the Dis
 #### Page Access:
 * Only signed in users may access the information under this screen and will be redirected to the Sign In Screen if they’re not logged in.
 
-<img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/FullSizeRender-25.jpeg">
+<p align="middle">
+<a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/FullSizeRender-25.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/FullSizeRender-25.jpeg" hspace="10" width="250px"/></a>
+</p>
+<p><em><b>Figure 7.</b> The initial screen shown when visiting the discover section. Immediately shows users the types of maps they can visit to see learn more about marine debris and where it accumulates on a global scale.</em></p>
 
 ### Discovery / Ocean Gyres Screen
 #### Features:
@@ -292,7 +296,7 @@ Signed in users cannot access the sign in form and will be redirected to the Dis
      * South Atlantic Ocean Gyre
      * See this link for more details on general locations: https://www.sciencelearn.org.nz/system/images/images/000/000/773/full/Map-of-ocean-gyres20160203-5318-1qufgnt.jpg?1522296740
 * In mobile view: a back arrow should be placed at the top left corner of the screen.
-
+* **See Figure 8.a and 8.b for a more in-depth look of the design details.**
 
 #### Functionality:
 * Clicking on a garbage patch will open up a tooltip containing the following details:
@@ -305,6 +309,12 @@ Signed in users cannot access the sign in form and will be redirected to the Dis
 #### Page Access:
 * Only signed in users may access the information under this screen and will be redirected to the Sign In Screen if they’re not logged in.
 
+<p align="middle">
+<a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/FullSizeRender-18.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/FullSizeRender-18.jpeg" hspace="10" width="250px"/></a>
+<a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/FullSizeRender-15.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/FullSizeRender-15.jpeg" hspace="10" width="250px"/></a>
+</p>
+<p><em><b>Figure 8.a and 8.b</b> The screen shown when visiting the Ocean Gyres map. Shows the users a world map with each of the 5 garbage patches depicted by a cluster of plastic waste.</em></p>
+
 ### Discovery / Ocean Gyres / Garbage Patch Screen
 
 #### Features:
@@ -316,6 +326,7 @@ Signed in users cannot access the sign in form and will be redirected to the Dis
 * The map should show visuals of the different ocean currents around the garbage patch. 
      * See this link for more details on how this should be displayed: https://www.sciencelearn.org.nz/system/images/images/000/000/773/full/Map-of-ocean-gyres20160203-5318-1qufgnt.jpg?1522296740
 * In mobile view: a back arrow should be placed at the top left corner of the screen.
+* **See Figure 9.a and 9.b for a more in-depth look of the design details.**
 
 #### Functionality:
 * Clicking on the “Facts” tab will show the facts of the specific garbage patch selected by the user. The image above the Tabs Bar remains the same.
@@ -329,6 +340,11 @@ Signed in users cannot access the sign in form and will be redirected to the Dis
 #### Page Access:
 * Only signed in users may access the information under this screen and will be redirected to the Sign In Screen if they’re not logged in.
 
+<p align="middle">
+<a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/FullSizeRender-20.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/FullSizeRender-20.jpeg" hspace="10" width="250px"/></a>
+<a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/FullSizeRender-26.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/FullSizeRender-26.jpeg" hspace="10" width="250px"/></a>
+</p>
+<p><em><b>Figure 9.a and 9.b</b> The screens shown when clicking on the details button of the tooltip on the Ocean Gyres map. Users can see both facts about a particular garbage patch and its impacts on environment, human health, and socioeconomics.</em></p>
 
 ### Discovery / Ocean Gyres / Garbage Patch / Facts Screen
 #### Features:
