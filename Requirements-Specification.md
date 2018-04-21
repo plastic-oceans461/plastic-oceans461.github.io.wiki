@@ -350,6 +350,7 @@ Signed in users cannot access the sign in form and will be redirected to the Dis
 #### Features:
 * This section should contain textual facts about the corresponding garbage patch as well as pictures. These are pulled from government websites such as the National Oceanic and Atmospheric Association and displayed in a list-style.
      * Facts retrieved from: https://marinedebris.noaa.gov/discover-issue
+* **See Figure 9.a for a more in-depth look of the design details.**
 
 #### Functionality:
 * Shares facts with the users about the extent of the different garbage patches in the world’s oceans. 
@@ -358,11 +359,11 @@ Signed in users cannot access the sign in form and will be redirected to the Dis
 * Only signed in users may access the information under this screen and will be redirected to the Sign In Screen if they’re not logged in.
 
 
-
 ### Discovery / Ocean Gyres / Garbage Patch / Effects Screen
 #### Features:
 * This section should contain textual facts about the corresponding garbage patch as well as pictures. These are pulled from government websites such as the National Oceanic and Atmospheric Association and displayed in a list-style.
 * Effects retrieved from: https://marinedebris.noaa.gov/discover-issue
+* **See Figure 9.b for a more in-depth look of the design details.**
 
 #### Functionality:
 * Shares the effects of garbage patches with the users and educates them on the detrimental effects these garbage patches can have on our ocean’s ecosystems. 
@@ -371,13 +372,13 @@ Signed in users cannot access the sign in form and will be redirected to the Dis
 * Only signed in users may access the information under this screen and will be redirected to the Sign In Screen if they’re not logged in.
 
 
-
 ### Discovery / Marine Debris Screen
 #### Features:
 * This section should contain a scrollable world map.
 * The shorelines of countries should be lined with clickable circles containing numbers denoting the total number of plastics that have been collected from the respective area along the shoreline.
 * Data is retrieved from: http://www.marinedebris.engr.uga.edu/newmap/
 * In mobile view: a back arrow should be placed at the top left corner of the screen.
+* **See Figure 10.a and 10.b for a more in-depth look of the design details.**
 
 Functionality:
 * Clicking on a circle should open up a tooltip containing the following information:
@@ -391,6 +392,108 @@ Functionality:
 #### Page Access:
 * Only signed in users may access the information under this screen and will be redirected to the Sign In Screen if they’re not logged in.
 
+<p align="middle">
+<a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/FullSizeRender-21.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/FullSizeRender-21.jpeg" hspace="10" width="250px"/></a>
+<a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/FullSizeRender-22.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/FullSizeRender-22.jpeg" hspace="10" width="250px"/></a>
+</p>
+<p><em><b>Figure 10.a and 10.b</b> The screen shown when visiting the Marine Debris map. Shows the users a world map with circles filled with numbers denoting the total amount of plastic debris that was found along shorelines and disposed of.</em></p>
+
+### Quizzes Screen
+#### Features:
+* This section should contain a table with table cells that have clickable buttons allowing access to different levels of quizzes
+* Each button will contain the following information:
+     * The title of the quiz (e.g. “Level One Quiz”)
+     * An icon of a location pin + the scope of the quiz (e.g. “Global”)
+     * The ratio of questions answered correctly + “correct” if user has taken the quiz before and “Not Taken” if the user has not taken the quiz before
+     * An arrow pointing to the right to denote that the quiz can be clicked on.
+* **See Figure 11 for a more in-depth look of the design details.**
+
+#### Functionality:
+* Clicking on a button (e.g. “Level One Quiz” button) should open up the corresponding Question Screen titled with the name of the quiz (e.g. “Level One Quiz”) and the questions associated with that particular quiz.
+
+#### Page Access:
+* Only signed in users may access the information under this screen and will be redirected to the Sign In Screen if they’re not logged in.
+
+<p align="middle">
+<a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/FullSizeRender-19.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/FullSizeRender-19.jpeg" hspace="10" width="250px"/></a>
+</p>
+<p><em><b>Figure 11</b> The initial screen shown when visiting the discover section and then clicking on the quizzes tab. Immediately shows users the types of quizzes they can take to test their knowledge about ocean plastics.</em></p>
+
+### Quizzes / Question Screen
+
+#### Features:
+* Each Question Screen should contain the following information:
+     * “Question” + current question number / total number of questions.
+     * A text bubble containing the quiz question.
+     * 3 buttons listed vertically, each containing a potential answer to the question, with only one being the correct answer.
+     * A “Submit” button.
+* In mobile view: a back arrow should be placed at the top left corner of the screen.
+* **See Figure 12 for a more in-depth look of the design details.**
+
+#### Functionality:
+* Clicking on the submit button should bring the user to the Answer Screen which will contain information relevant to the current question and the user’s answer and whether or not they were correct.
+* Only 1 out of the 3 answer buttons can be selected at a time, this way the user only submits one answer.
+* The selected button will be disabled and brightly colored and the other buttons will still be enabled and colored grey.
+* The “Submit” button will be disabled and colored grey until an answer button is selected, upon which it will become enabled and brightly colored.
+* For mobile view only:
+     * Clicking on the back arrow in the navigation bar should bring the user back to the Quizzes Screen.
+
+#### Failure:
+* Clicking on an answer button that is already selected will cause no change in the screen.
+* Clicking on the “Submit” button when none of the answer buttons have been selected will cause no change in the screen.
+* Navigating outside of the quiz while taking it will cause the user will have to start back at the beginning if they wish to take the quiz again.
+
+#### Page Access:
+* Only signed in users may access the information under this screen and will be redirected to the Sign In Screen if they’re not logged in.
+
+<p align="middle">
+<a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/FullSizeRender-16.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/FullSizeRender-16.jpeg" hspace="10" width="250px"/></a>
+</p>
+<p><em><b>Figure 12</b> The initial screen shown when opening a quiz. The user is prompted to answer a specified number of questions that test their knowledge about ocean plastics.</em></p>
+
+### Quizzes / Answer Screen
+
+#### Features:
+* The Answer Screen should contain the following information:
+     * “Correct!” if the user selected the correct answer and “Incorrect!” if the user selected an incorrect answer
+     * The user’s answer is always display, but “is not the right answer” is added if the user selected an incorrect answer.
+     * The correct answer.
+     * A “Next” button.
+* In mobile view: a back arrow should be placed at the top left corner of the screen.
+* **See Figure 13.a and 13.b for a more in-depth look of the design details.**
+
+#### Functionality:
+* Clicking the “Next” button will take users to Question Screen containing the next question if there are additional questions in the quiz. If there are no more questions in the quiz, users will be taken to the Results Screen.
+* For mobile view only:
+     * Clicking on the back arrow in the navigation bar should bring the user back to the Footprint Screen.
+
+#### Page Access:
+* Only signed in users may access the information under this screen and will be redirected to the Sign In Screen if they’re not logged in.
+
+<p align="middle">
+<a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/FullSizeRender-17.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/FullSizeRender-17.jpeg" hspace="10" width="250px"/></a>
+<a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/FullSizeRender-23.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/FullSizeRender-23.jpeg" hspace="10" width="250px"/></a>
+</p>
+<p><em><b>Figure 13.a and 13.b</b> The screens shown after answering a quiz question either correctly or incorrectly. Both instances reveal why the rationale behind why the correct answer is right.</em></p>
+
+### Quizzes / Results Screen
+
+#### Features:
+* The Results Screen should contain the following information:
+     * “You got” + the number of questions the user answered correctly + “of” + the total number of questions + “questions correct!”
+     * A “Done” button.
+* **See Figure 14 for a more in-depth look of the design details.**
+
+#### Functionality:
+* Clicking on the “Done” button will take users to the Quizzes Screen to view more quizzes.
+
+#### Page Access:
+* Only signed in users may access the information under this screen and will be redirected to the Sign In Screen if they’re not logged in.
+
+<p align="middle">
+<a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/FullSizeRender-24.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/FullSizeRender-24.jpeg" hspace="10" width="250px"/></a>
+</p>
+<p><em><b>Figure 14</b> The screen shown after a user completes a quiz. Reveals how many questions they got right out of the total number they answered.</em></p>
 
 ### Footprint Screen
 
@@ -449,7 +552,6 @@ Functionality:
 * Only signed in users may access the information under this screen and will be redirected to the Sign In Screen if they’re not logged in.
 
 
-
 ### Footprint / Active Pledges Screen
 
 ####Features:
@@ -480,84 +582,6 @@ Functionality:
 * Only signed in users may access the information under this screen and will be redirected to the Sign In Screen if they’re not logged in.
 
 
-
-### Quizzes Screen
-#### Features:
-* This section should contain a table with table cells that have clickable buttons allowing access to different levels of quizzes
-* Each button will contain the following information:
-     * The title of the quiz (e.g. “Level One Quiz”)
-     * An icon of a location pin + the scope of the quiz (e.g. “Global”)
-     * The ratio of questions answered correctly + “correct” if user has taken the quiz before and “Not Taken” if the user has not taken the quiz before
-     * An arrow pointing to the right to denote that the quiz can be clicked on.
-
-#### Functionality:
-* Clicking on a button (e.g. “Level One Quiz” button) should open up the corresponding Question Screen titled with the name of the quiz (e.g. “Level One Quiz”) and the questions associated with that particular quiz.
-
-#### Page Access:
-* Only signed in users may access the information under this screen and will be redirected to the Sign In Screen if they’re not logged in.
-
-
-### Quizzes / Question Screen
-
-#### Features:
-* Each Question Screen should contain the following information:
-     * “Question” + current question number / total number of questions.
-     * A text bubble containing the quiz question.
-     * 3 buttons listed vertically, each containing a potential answer to the question, with only one being the correct answer.
-     * A “Submit” button.
-* In mobile view: a back arrow should be placed at the top left corner of the screen.
-
-#### Functionality:
-* Clicking on the submit button should bring the user to the Answer Screen which will contain information relevant to the current question and the user’s answer and whether or not they were correct.
-* Only 1 out of the 3 answer buttons can be selected at a time, this way the user only submits one answer.
-* The selected button will be disabled and brightly colored and the other buttons will still be enabled and colored grey.
-* The “Submit” button will be disabled and colored grey until an answer button is selected, upon which it will become enabled and brightly colored.
-* For mobile view only:
-     * Clicking on the back arrow in the navigation bar should bring the user back to the Quizzes Screen.
-
-#### Failure:
-* Clicking on an answer button that is already selected will cause no change in the screen.
-* Clicking on the “Submit” button when none of the answer buttons have been selected will cause no change in the screen.
-* Navigating outside of the quiz while taking it will cause the user will have to start back at the beginning if they wish to take the quiz again.
-
-#### Page Access:
-* Only signed in users may access the information under this screen and will be redirected to the Sign In Screen if they’re not logged in.
-
-
-### Quizzes / Answer Screen
-
-#### Features:
-* The Answer Screen should contain the following information:
-     * “Correct!” if the user selected the correct answer and “Try Again!” if the user selected an incorrect answer
-     * The user’s answer is always display, but “is not the right answer” is added if the user selected an incorrect answer.
-     * The correct answer.
-     * A “Next” button.
-* In mobile view: a back arrow should be placed at the top left corner of the screen.
-
-#### Functionality:
-* Clicking the “Next” button will take users to Question Screen containing the next question if there are additional questions in the quiz. If there are no more questions in the quiz, users will be taken to the Results Screen.
-* For mobile view only:
-     * Clicking on the back arrow in the navigation bar should bring the user back to the Footprint Screen.
-
-#### Page Access:
-* Only signed in users may access the information under this screen and will be redirected to the Sign In Screen if they’re not logged in.
-
-
-### Quizzes / Results Screen
-
-#### Features:
-* The Results Screen should contain the following information:
-     * “You got” + the number of questions the user answered correctly + “of” + the total number of questions + “questions correct!”
-     * A “Done” button.
-
-#### Functionality:
-* Clicking on the “Done” button will take users to the Quizzes Screen to view more quizzes.
-
-#### Page Access:
-* Only signed in users may access the information under this screen and will be redirected to the Sign In Screen if they’re not logged in.
-
-
-
 ### User Profile
 #### Features:
 * The user profile should contain the following components:
@@ -571,7 +595,6 @@ Functionality:
 
 #### Page Access:
 * Only signed in users may access the information under this screen and will be redirected to the Sign In Screen if they’re not logged in.
-
 
 
 ### User Profile / Settings
