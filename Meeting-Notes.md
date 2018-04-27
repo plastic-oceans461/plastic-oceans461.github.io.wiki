@@ -60,3 +60,37 @@ Attendees: Lisa, Alexis, Vanessa, Jane
 ## TODO list
 * Redraw the screens we changed and add them to the document
 
+
+***
+
+
+# April 25, 2018
+Attendees: Lisa, Alexis, Vanessa, Jane
+
+## Agenda
+Review all components and their functions
+List out factors that might affect the code we write (React, Firebase)
+List out libraries and frameworks we are using and provide rationales
+Create data model
+Split up architectural specification work amongst team members
+Finish writing the architectural specification
+Final walkthrough of architectural specification
+
+## Summary of Discussions
+* Components review
+    * We decided to remove the Ocean Gyres section of our application. We felt that the information provided in this section was not necessary and that we would not be able to present it in the best way possible
+* Libraries and Frameworks
+    * We decided to use React, Firebase, React D3, and Bootstrap. We all have experience in React and Firebase, Jane and Vanessa have experience using Bootstrap, and Lisa and Alexis have experience with D3. We reviewed how React components are structured and how data is stored in Firebase.
+
+## Accomplishments
+* Completed key parts of architectural specification
+* Decided on libraries to use
+* Reviewed React and Firebase
+
+## Problems
+* How to map out data and create data model?
+* Too many components. Is Ocean Gyres necessary?
+
+## TODO List
+* Finish writing up architectural specification
+* Create a visual of our data model
