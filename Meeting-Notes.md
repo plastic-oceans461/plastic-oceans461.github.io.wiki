@@ -68,13 +68,13 @@ Attendees: Lisa, Alexis, Vanessa, Jane
 Attendees: Lisa, Alexis, Vanessa, Jane
 
 ## Agenda
-Review all components and their functions
-List out factors that might affect the code we write (React, Firebase)
-List out libraries and frameworks we are using and provide rationales
-Create data model
-Split up architectural specification work amongst team members
-Finish writing the architectural specification
-Final walkthrough of architectural specification
+* Review all components and their functions
+* List out factors that might affect the code we write (React, Firebase)
+* List out libraries and frameworks we are using and provide rationales
+* Create data model
+* Split up architectural specification work amongst team members
+* Finish writing the architectural specification
+* Final walkthrough of architectural specification
 
 ## Summary of Discussions
 * Components review
