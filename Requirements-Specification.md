@@ -17,6 +17,8 @@
 
 ### Opening Screen
 #### Features:
+* This screen should contain a header called "Plastic Ocean"
+* This screen should contain a subheader called "Help reduce your plastic footprint."
 * This screen contains two buttons  (**see Figure 2**):
     * Sign Up Button - Takes the user to the Sign Up Screen
     * Sign In Button - Takes the user to the Sign In Screen
@@ -27,7 +29,7 @@ A user who is already signed in should not be able to access this screen and sho
 <p align="middle">
 <a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/New%20Opening.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/New%20Opening.jpeg" hspace="10" width="250px"/></a>
 </p>
-<p><em><b>Figure 2.</b> What the user sees when they first open the application.</em></p>
+<p><em><b>Figure 2.</b> What the user will see when they first open the application.</em></p>
 
 ### Sign Up Screen
 #### Features: 
