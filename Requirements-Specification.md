@@ -566,7 +566,7 @@ Functionality:
 
 <p align="middle">
 <a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/profile-settings2.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/profile-settings2.jpeg" hspace="10" width="250px"/></a>
-<a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/profile-settingsconfirm.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/profile-settingsconfirm.jpeg" hspace="10" width="250px"/></a>
+<a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/profile-settingsconfirm2.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/profile-settingsconfirm2.jpeg" hspace="10" width="250px"/></a>
 </p>
 <p><em><b>Figure 20.a & 20.b.</b> The settings for a profile contains all of the information from their initial signup that can be edited whenever the user chooses to. A popup box will occur (20.b) when the user saves their settings, alerting them that their information has been successfully updated.</em></p>
 
