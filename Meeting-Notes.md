@@ -121,3 +121,37 @@ Completed most sections of verification plan
 ## TODO List
 * Complete rest of manual tests
 * Write out all automated tests
+
+
+***
+
+
+# May 19, 2018
+Attendees: Lisa, Alexis, Vanessa, Jane
+
+## Agenda
+Fix requirements specification and evaluate for requirements freeze
+Fix verification plan
+Discuss adding MDL
+
+## Summary of Discussions
+* Requirements specification
+    * We decided to remove the customizable pledges and the sharing function. We felt that allowing users to choose the number of plastics they want to avoid using is not necessary because we can make recommendations for them based on global averages.
+* Fix verification plan
+    * We decided that we would need to check the results for all answer choices on all the quizzes in order to make sure they were working properly.
+* Adding MDL
+    * Material Design Lite has certain components that we would like to use such as cards and profile photo resizing.
+
+## Accomplishments
+* Fixed all previous errors on requirements specification and removed customizable pledges and sharing.
+* Fixed and submitted verification plan based on comments
+* Added Material Design Lite
+
+## Problems
+* Making sure everything that should be removed is removed from both the requirements and verification specification
+
+## TODO List
+* Complete all code due 5/19
+* Work on code due next week
+
+
