@@ -1,7 +1,5 @@
 # Plastic Oceans Requirements Specification
 
-[Link to our Google document](https://docs.google.com/document/d/1Q80rQk6dJSGOAmR40y1QH9cfh5pEuN0Yd9d1vPFLRlM/edit?usp=sharing) that formats the following in tables for greater readability.
-
 ### General
 * The application should automatically be displayed to fit the screen with correct dimensions on both desktop and mobile platforms.
      * The user is considered to be using a mobile device if their screen width is less than or equal to 700 px (**see Figure 1.a**).
@@ -17,7 +15,9 @@
 
 ### Opening Screen
 #### Features:
-* This screen should contain a header called "Plastic Ocean"
+* This screen should contain no header or bottom navigation (since the user is logged out) if in mobile view.
+* This screen should contain a top header with the text Plastic Oceans along with the drawer icon and corresponding links (Discovery, Footprint, and Quizzes) if in desktop view.
+    * If any of the links are clicked on and the user is not logged in, an error message will be displayed: "You are not logged in. Log in here."
 * This screen should contain a subheader called "Help reduce your plastic footprint."
 * This screen contains two buttons  (**see Figure 2**):
     * Sign Up Button - Takes the user to the Sign Up Screen
@@ -33,6 +33,9 @@ A user who is already signed in should not be able to access this screen and sho
 
 ### Sign Up Screen
 #### Features: 
+* This screen should contain a top header (with the text Plastic Oceans), but contain no bottom navigation (since the user is logged out) if in mobile view.
+* This screen should contain a top header with the text Plastic Oceans along with the drawer icon and corresponding links (Discovery, Footprint, and Quizzes) if in desktop view.
+    * If any of the links are clicked on and the user is not logged in, an error message will be displayed: "You are not logged in. Log in here."
 * Should contain 7 text fields:
     * first name (required)
     * last name (required)
@@ -87,6 +90,9 @@ A user who is already signed in should not be able to access this screen and sho
 
 ### Sign In Screen
 #### Features: 
+* This screen should contain a top header (with the text Plastic Oceans), but contain no bottom navigation (since the user is logged out) if in mobile view.
+* This screen should contain a top header with the text Plastic Oceans along with the drawer icon and corresponding links (Discovery, Footprint, and Quizzes) if in desktop view.
+    * If any of the links are clicked on and the user is not logged in, an error message will be displayed: "You are not logged in. Log in here."
 * Should contain 2 text fields:
     * Text field for email address (required)
     * Text field for password (required); input is displayed as dots/asterisks to protect the user’s data and to provide privacy. 
@@ -95,6 +101,7 @@ A user who is already signed in should not be able to access this screen and sho
 * “Forgot your password?” link below the sign in form allows a user to reset their password if they forgot it.
 * “Don’t have an account?” link will be listed below the sign up form and submit button that gives the user the option to navigate to the Sign Up Screen if they don’t have an account.
 * **See Figure 4 for an in-depth look at the design details.**
+* There will be no bottom navigation bar 
 
 #### Functionality: 
 * Users will be able to interact with all text fields and supply their information to satisfy the requirements outlined in the errors section below. Once they’re finished filling out the form, they will be able to interact with the submit button in order to submit their information. 
@@ -144,25 +151,25 @@ Signed in users cannot access the sign in form and will be redirected to the Dis
 
 ### Forgot Password Screen
 #### Features:
-* Should contain 2 text fields:
-* Username text field
+* Should contain 1 text field:
 * Email text field
-* Both of the text fields do not require input, but the user must provide input to at least one of the fields in order to submit a lost password request. 
+* The user must provide the email address associated with their account in order to submit a lost password request. 
 * Submit button (initially shown as grey and disabled).
 * **See Figure 5 for a more in-depth look of the design details.**
 
 #### Functionality: 
-* With one of the fields filled out of their choosing, the submit button will be enabled and once the user clicks it, they will then be sent an email with a link to reset their password.
+* When the email address field is filled out, the submit button will be enabled and once the user clicks it, they will then be sent an email with a link to reset their password.
 
 #### Errors: 
-* Both text fields are left blank (only one text field must be filled in order to request a lost password, not both).
-* Either an invalid username or email is provided that is not stored in the database.
+* The email address text field is left blank.
+* The email address is badly formatted (should be in a format like name@domainname.edu)
+* The email address inputted is not registered with Plastic Oceans.
 
 #### Success:
-* When the user clicks the submit button they will be sent an email with a link to reset their password. Clicking on this link will bring them to the Reset Password Screen.
+* When the user clicks the submit button they will be sent an email to the provided email with a link to reset their password. Clicking on this link in the email will bring them to the Reset Password Screen. 
 
 #### Failure: 
-* Users who supply the incorrect credentials or fill out the form incorrectly will not receive an email and will be unable to reset their password.
+* Users who supply the incorrect email or fill out the form incorrectly will not receive an email and will be unable to reset their password.
 * If errors occur with the content they are entering in the text fields, an appropriate error should be displayed below the text field in a darker red font color and a smaller font size. This error text should be a real-time update and be displayed as the user types without the need to click submit to see the errors. 
  
 <p align="middle">
