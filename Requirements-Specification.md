@@ -35,10 +35,10 @@ A user who is already signed in should not be able to access this screen and sho
 #### Features: 
 * Should contain 7 text fields:
     * first name (required)
-    * last name (optional)
+    * last name (required)
     * username (required)
     * email address (required)
-    * location (optional)
+    * location (required) (a drop menu that has the three following options "Urban", "Surburban", and "Rural")
     * password (required); input is displayed as dots/asterisks to protect the user’s data and to provide privacy. 
     * password confirmation (required); input is displayed as dots/asterisks to protect the user’s data and to provide privacy. 
 * Each text field has a corresponding label that denotes what type of information the text field accepts.
@@ -51,10 +51,12 @@ A user who is already signed in should not be able to access this screen and sho
      * Submit button is enabled and brightly colored to demonstrate to the user that the form is submittable.
      * Submit button is disabled and colored grey to demonstrate to the user that the form cannot be submitted in its current state. 
 * This form will monitor for all of the errors below and prevent users from submitting an inappropriately filled out form. 
+* Since all fields are required, there will be no visible indication a field is required. However, until all fields are filled out properly, the submit button will not become enabled. Appropriate errors will be displayed below the field indicating any errors made by the user.
 
 #### Errors: 
 * First name text field is left blank.
 * First name text field contains numbers.
+* Last name text field is left blank.
 * Last name text field contains numbers.
 * Improperly formatted email (should be in a format like name@domainname.edu) provided in email text field.
 * Username text field is left blank.
@@ -62,6 +64,7 @@ A user who is already signed in should not be able to access this screen and sho
 * Username text field input is greater than 20 characters.
 * Email text field is left blank.
 * Email is already in use.
+* Location is left blank.
 * Password text field input has fewer than 8 characters.
 * Password text field is left blank.
 * Password confirmation text field is left blank.
@@ -91,13 +94,14 @@ A user who is already signed in should not be able to access this screen and sho
 * Submit button (initially shown as grey and disabled) with the label “submit”.
 * “Forgot your password?” link below the sign in form allows a user to reset their password if they forgot it.
 * “Don’t have an account?” link will be listed below the sign up form and submit button that gives the user the option to navigate to the Sign Up Screen if they don’t have an account.
-* **See Figure 3 for an in-depth look at the design details.**
+* **See Figure 4 for an in-depth look at the design details.**
 
 #### Functionality: 
 * Users will be able to interact with all text fields and supply their information to satisfy the requirements outlined in the errors section below. Once they’re finished filling out the form, they will be able to interact with the submit button in order to submit their information. 
      * Submit button is enabled and brightly colored to demonstrate to the user that the form is submittable.
      * Submit button is disabled and colored grey to demonstrate to the user that the form cannot be submitted in its current state. 
 * This form will monitor for all of the errors below and prevent users from submitting an inappropriately filled out form. 
+* Since all fields are required, there will be no visible indication a field is required. However, until all fields are filled out properly, the submit button will not become enabled. Appropriate errors will be displayed below the field indicating any errors made by the user.
 
 #### Errors:
 * Email address text field is left blank.
