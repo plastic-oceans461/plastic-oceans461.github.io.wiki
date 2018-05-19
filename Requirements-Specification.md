@@ -310,13 +310,14 @@ Functionality:
 
 ### Quizzes Screen
 #### Features:
-* This section should contain a table with table cells that have clickable buttons allowing access to different levels of quizzes
+* This section should contain a table with 3 table rows that have clickable buttons allowing access to different levels of quizzes. There are three quizzes in total which matches the number of rows in the table. 
 * Each button will contain the following information:
-     * The title of the quiz (e.g. “Level One Quiz”)
+     * The title of the quiz (e.g. “Level One Quiz”, "Level Two Quiz", "Level Three Quiz")
      * An icon of a location pin + the scope of the quiz (e.g. “Global”)
      * The ratio of questions answered correctly + “correct” if user has taken the quiz before and “Not Taken” if the user has not taken the quiz before
      * An arrow pointing to the right to denote that the quiz can be clicked on.
-* **See Figure 11 for a more in-depth look of the design details.**
+     * The quiz content comes from our Firebase database under the "Quizzes" section. Within "Quizzes" there are three quizzes labled "Quiz 1", "Quiz 2", "Quiz 3". After querying the database, an object will returned that looks like Figure 11.b.
+* **See Figure 11.a for a more in-depth look of the design details.**
 
 #### Functionality:
 * Clicking on a button (e.g. “Level One Quiz” button) should open up the corresponding Question Screen titled with the name of the quiz (e.g. “Level One Quiz”) and the questions associated with that particular quiz.
@@ -327,7 +328,7 @@ Functionality:
 <p align="middle">
 <a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/FullSizeRender-19.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/FullSizeRender-19.jpeg" hspace="10" width="250px"/></a>
 </p>
-<p><em><b>Figure 11</b> The initial screen shown when visiting the discover section and then clicking on the quizzes tab. Immediately shows users the types of quizzes they can take to test their knowledge about ocean plastics.</em></p>
+<p><em><b>Figure 11.a and 11.b</b> The initial screen shown when visiting the discover section and then clicking on the quizzes tab. Immediately shows users the types of quizzes they can take to test their knowledge about ocean plastics.</em></p>
 
 ### Quizzes / Question Screen
 
