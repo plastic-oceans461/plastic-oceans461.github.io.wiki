@@ -334,7 +334,7 @@ Functionality:
 <p align="middle">
 <a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/data%20model.png"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/data%20model.png" hspace="10" width="550px"></a>
 </p>
-<p><em><b>Figure 11.b</b> The data model of our Firebase database. Returned as an object when queried.</em></p>
+<p><em><b>Figure 11.b</b> A sample of the data model of our Firebase database. Returned as an object when queried. This only shows a portion of the entire quiz model, but every quiz uses the same model in the database.</em></p>
 
 ### Quizzes / Question Screen
 
