@@ -8,6 +8,7 @@
 * The User Profile is always accessible via the user icon on the top right corner (mobile view) or in the drawer menu (desktop view) on the left.
 * For all screens, except Opening, Sign In, and Sign Up (view the corresponding sections later on in the specification to see the slight modifications made to the navigation components), they will the corresponding navigation components:
     * Mobile View: There is a top header with the appropriate text indicating what page the user is on. Such as, "Quiz Results", "Profile", or "Footprint". The bottom navigation is always visible and includes links for the following tabs: "Discover", "Footprint", and "Quizzes" (**see Figure 1.a**).
+        * There will be no back button displayed on any mobile web view screen because the browser's back button will suffice.
     * Web View: There is a top header that includes the text Plastic Oceans with a small ocean icon along with the drawer menu icon and corresponding links (Discovery, Footprint, and Quizzes).
         * If the drawer menu is opened, the following information will be displayed: the user's username, the user's avatar, a link to their profile, a link to account settings, and a logout button (**see Figure 1.b**).
 
@@ -287,7 +288,6 @@ Signed in users cannot access the sign in form and will be redirected to the Dis
 * This section should contain a scrollable world map.
 * The shorelines of countries should be lined with clickable circles containing numbers denoting the total number of plastics that have been collected from the respective area along the shoreline.
 * Data is retrieved and downloaded as a .JSON file with permission and credit to: http://www.marinedebris.engr.uga.edu/newmap/
-* In mobile view: a back arrow should be placed at the top left corner of the screen.
 * **See Figure 10.a and 10.b for a more in-depth look of the design details.**
 
 Functionality:
@@ -296,8 +296,6 @@ Functionality:
      * A list of the amount of each specific type of plastic that has been collected (e.g. “10 plastic bags”)
      * A “Close” button
 * Clicking the close button in the tooltip will close the tooltip.
-* For mobile view only:
-     * Clicking on the back arrow in the navigation bar should bring the user back to the Discovery Screen.
 
 #### Page Access:
 * Only signed in users may access the information under this screen and will be redirected to the Sign In Screen if they’re not logged in.
@@ -343,8 +341,8 @@ Functionality:
      * “Question” + current question number / total number of questions.
      * A text bubble containing the quiz question.
      * 3 buttons listed vertically, each containing a potential answer to the question, with only one being the correct answer.
+         * All answers will be shuffled each time the quiz is taken to encourage the user to learn the material.
      * A “Submit” button.
-* In mobile view: a back arrow should be placed at the top left corner of the screen.
 * **See Figure 12 for a more in-depth look of the design details.**
 
 #### Functionality:
@@ -352,8 +350,6 @@ Functionality:
 * Only 1 out of the 3 answer buttons can be selected at a time, this way the user only submits one answer.
 * The selected button will be disabled and brightly colored and the other buttons will still be enabled and colored grey.
 * The “Submit” button will be disabled and colored grey until an answer button is selected, upon which it will become enabled and brightly colored.
-* For mobile view only:
-     * Clicking on the back arrow in the navigation bar should bring the user back to the Quizzes Screen.
 
 #### Failure:
 * Clicking on an answer button that is already selected will cause no change in the screen.
@@ -376,13 +372,11 @@ Functionality:
      * The user’s answer is always display, but “is not the right answer” is added if the user selected an incorrect answer.
      * The correct answer.
      * A “Next” button.
-* In mobile view: a back arrow should be placed at the top left corner of the screen.
+* Will include a link to the source from where we got our question from so users can look more in-depth at the information.
 * **See Figure 13.a and 13.b for a more in-depth look of the design details.**
 
 #### Functionality:
 * Clicking the “Next” button will take users to Question Screen containing the next question if there are additional questions in the quiz. If there are no more questions in the quiz, users will be taken to the Results Screen.
-* For mobile view only:
-     * Clicking on the back arrow in the navigation bar should bring the user back to the Footprint Screen.
 
 #### Page Access:
 * Only signed in users may access the information under this screen and will be redirected to the Sign In Screen if they’re not logged in.
@@ -430,45 +424,31 @@ Functionality:
 * Only signed in users may access the information under this screen and will be redirected to the Sign In Screen if they’re not logged in.
 
 <p align="middle">
-<a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/footprint-blockview.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/footprint-blockview.jpeg" hspace="10" width="250px"/></a>
 <a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/footprint-listview.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/footprint-listview.jpeg" hspace="10" width="250px"/></a>
 </p>
-<p><em><b>Figure 15.a & 15.b.</b> The screen shown when a user clicks on the "Footprint" tab. The screen is split into two sections, location and pledges, where the pledges can be viewed in two different ways: block (15.a) and list (15.b). No matter the view, all of the same infomation is displayed.</em></p>
+<p><em><b>& 15</b> The screen shown when a user clicks on the "Footprint" tab. The screen is split into two sections, location and pledges, where the pledges are displayed in a list view</em></p>
 
 ### Footprint / My Footprint Screen
 #### Features:
-* This section contains the following subsections (**see Figure 15.a & 15.b**):
+* This section contains the following subsections (**see Figure 15**):
      * Location
      * Pledges
 * The Location subsection contains the following:
-     * “Location” followed by the user’s location type (i.e. “Urban City”).
+     * “Location” followed by the user’s location type which was required upon sign up (i.e. “Urban”, "Suburban", or "Rural")
      * A measurement of the user’s footprint calculated based off of the pledges that they sign (grams per week).
      * An average person’s footprint (grams per week).
 * The Pledges subsection contains the following:
-     * A horizontally scrollable list (default view: block) [**see Figure 15.a**].
-          * Each list item should contain a pledge title, an image icon representative of the pledge, a brief text description of the pledge and an “Accept” button.
-          * A vertically scrollable list (alternative view: list) [**see Figure 15.b**].
+          * A vertically scrollable list (alternative view: list) [**see Figure 15**].
                * Each list item should contain a pledge title, an image icon representative of the pledge, a brief text description of the pledge and an “Accept” button.
-     * A drop down menu with the title of “View” will allow the user to toggle the different views (block and list) for the pledges.
-* In mobile view: a back arrow should be placed at the top left corner of the screen.
 
 #### Functionality:
-* The average for the user’s location is collected from a third party dataset.
+* The average for the user’s location is collected from a third party dataset or data collected from another source.
 * Calculating the user’s footprint when the user accepts a pledge:
      * Each pledge is associated with a measurement representing the weight of plastic that will be saved per day if the pledge is taken. This information is stored in our database (**see Figure 16**).
-         * After accepting a pledge, a user can chose to share their pledge on social media (**see Figure 17.a & 17.b**). 
+         * After accepting a pledge, a user can see how much they can reduce their footprint by. (**see Figure 17**). 
      * For every complete day a user has active pledges, the plastic weight measurements of each pledge will be totaled.
      * This total is subtracted from the average footprint. The resulting number is the user’s estimated footprint.
-* Clicking on the View drop down menu will display two options, Block and List.
-     * Clicking Block will display the pledges in a horizontally scrollable list (**see Figure 15.a**).
-     * Clicking List will display the pledges in a vertically scrollable list (**see Figure 15.b**).
 * Clicking on the Accept button on a pledge will remove it from the Pledges list and add it to the list under Footprint / Active Pledges Screen.
-* If the user is logged in from multiple devices in different locations, then each device will have its corresponding location displayed separately.
-* For mobile view only:
-     * Clicking on the back arrow in the navigation bar should bring the user back to the Footprint Screen.
-
-#### Errors:
-* If the user does not allow the application to use their location, a message will be shown under the Location subsection with the text “Please enable location services to access this feature.” The application will then be unable to access the user’s location and must perform without it.
 
 #### Page Access:
 * Only signed in users may access the information under this screen and will be redirected to the Sign In Screen if they’re not logged in.
@@ -481,21 +461,18 @@ Functionality:
 
 <p align="middle">
 <a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/footprint-accept.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/footprint-accept.jpeg" hspace="10" width="250px"/></a>
-<a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/footprint-%20share.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/footprint-%20share.jpeg" hspace="10" width="250px"/></a>
 </p>
-<p><em><b>Figure 17.a & 17.b.</b> The screen shown occurs when a user is done inputting how much waste they will avoid. Once the pledge is accepted, they can choose to share it (17.a). By clicking on share (17.b), they can chose what social media platforms to share their accepted pledge to.</em></p>
+<p><em><b>Figure 17</b> The screen shown occurs when a user is done inputting how much waste they will avoid.</em></p>
 
 ### Footprint / Active Pledges Screen
 
-####Features:
+#### Features:
 * This section should contain a vertically scrollable list with clickable list items (**see Figure 18.a**).
 * Each list item should contain the following:
     * the name of the pledge
     * an icon representing the pledge
     * a short description of the pledge
     * a “Delete” button
-    * a “Share” button
-    * In mobile view: a back arrow should be placed at the top left corner of the screen.
 
 #### Functionality:
 * When the user clicks on one of the list items’ “Delete” button, a new dialogue box is opened and interaction with the rest of the page is disabled. It contains the following (**see Figure 18.b**):
@@ -504,12 +481,6 @@ Functionality:
           * Clicking on this button will remove the selected pledge from the Active Pledges list and add it back to the Pledges list under the My Footprint sub-feature.
      * A “Cancel” button
           * Clicking on this button will cancel the action and remove the dialogue pop-up box off of the screen.
-* When the user clicks on one of the list items’ “Share” button, a new dialogue box is opened and interaction with the rest of the page is disabled. It will contain the following (**see Figure 17.b**):
-     * Text saying “Which platforms do you want to share this pledge on?”
-     * A list of platforms including Facebook, Twitter, and text message.
-          * Clicking on any platform will redirect the user to that platform to confirm the message they will post, which will include the text: “I’m sharing my pledge name to help reduce plastic waste. Want to join me? *link to app*”
-* For mobile view only:
-     * Clicking on the back arrow in the navigation bar should bring the user back to the Footprint Screen.
 
 #### Page Access:
 * Only signed in users may access the information under this screen and will be redirected to the Sign In Screen if they’re not logged in.
@@ -526,11 +497,11 @@ Functionality:
 * The user profile should contain the following components (**see Figure 19**):
      * An image of the user (default user icon is displayed instead if the user has not added their photo)
      * Username
-     * User location (City, State or City, Country)
-     * User Level
+     * User location ("Urban", "Suburban", or "Rural")
+     * User Level (based on # of quizzes completed 1 quiz completed = level 1)
      * Current footprint measurement
      * Number of pledges signed
-     * A “Settings” button on the top right corner (represented as the gear icon)
+     * A “Settings” button on the top right corner (represented as the gear icon) (mobile view only)
 
 #### Page Access:
 * Only signed in users may access the information under this screen and will be redirected to the Sign In Screen if they’re not logged in.
@@ -544,17 +515,16 @@ Functionality:
 
 #### Features:
 * The settings feature should contain the following fields (**see Figure 20.a**):
-     * An image of the user (default user icon is displayed instead if the user has not added their photo)
+     * Avatar (default user icon is displayed instead if the user has not added their photo)
      * First Name
      * Last Name
      * Username
-     * User location (City, State or City, Country)
+     * User location ("Urban", "Suburban", or "Rural")
      * User Email
      * Password
      * Confirm password
-     * A back button (displayed as an arrow on the top left)
      * A “Save” button
-     * A "Logout" button
+     * A "Logout" button (only on mobile view, Logout will be in the drawer menu for desktop view)
 
 #### Functionality:
 * Each of the fields listed above should be clickable.
@@ -575,6 +545,7 @@ Functionality:
      * A list of the fields that are invalid
      * A brief explanation as to why it is invalid
 * Invalid information includes:
+     * Avatar URL is badly formatted (doesn't end in .png for example)
      * A username that is already in use
      * An email address that is already in use
      * A badly formatted email address (should be in a format like name@domainname.edu)
