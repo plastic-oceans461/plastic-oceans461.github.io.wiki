@@ -8,7 +8,7 @@
 * The User Profile is always accessible via the user icon on the top right corner (mobile view) or in the drawer menu (desktop view) on the left.
 * For all screens, except Opening, Sign In, and Sign Up (view the corresponding sections later on in the specification to see the slight modifications made to the navigation components), they will the corresponding navigation components:
     * Mobile View: There is a top header with the appropriate text indicating what page the user is on. Such as, "Quiz Results", "Profile", or "Footprint". The bottom navigation is always visible and includes links for the following tabs: "Discover", "Footprint", and "Quizzes" (**see Figure 1.a**).
-        * There will be no back button displayed on any mobile web view screen because the browser's back button will suffice.
+        * There will be no back button displayed on any mobile web view screen because the browser's back button will suffice (ignore any back buttons seen in any **Figures**).
     * Web View: There is a top header that includes the text Plastic Oceans with a small ocean icon along with the drawer menu icon and corresponding links (Discovery, Footprint, and Quizzes).
         * If the drawer menu is opened, the following information will be displayed: the user's username, the user's avatar, a link to their profile, a link to account settings, and a logout button (**see Figure 1.b**).
 
