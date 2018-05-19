@@ -328,7 +328,12 @@ Functionality:
 <p align="middle">
 <a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/FullSizeRender-19.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/FullSizeRender-19.jpeg" hspace="10" width="250px"/></a>
 </p>
-<p><em><b>Figure 11.a and 11.b</b> The initial screen shown when visiting the discover section and then clicking on the quizzes tab. Immediately shows users the types of quizzes they can take to test their knowledge about ocean plastics.</em></p>
+<p><em><b>Figure 11.a</b> The initial screen shown when visiting the discover section and then clicking on the quizzes tab. Immediately shows users the types of quizzes they can take to test their knowledge about ocean plastics.</em></p>
+
+<p align="middle">
+<a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/data%20model.png"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/data%20model.png" hspace="10" width="250px"></a>
+</p>
+<p><em><b>Figure 11.b</b> The data model of our Firebase database. Returned as an object when queried.</em></p>
 
 ### Quizzes / Question Screen
 
