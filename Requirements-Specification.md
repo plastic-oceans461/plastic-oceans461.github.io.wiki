@@ -261,21 +261,15 @@ Signed in users cannot access the sign in form and will be redirected to the Dis
           * Clicking on any of the three links in the navigation bar will immediately redirect the user to the Sign In Screen, prompting the user to sign in before viewing content.
 * If a user signs out and happens to leave another tab open where it “looks” like they’re still logged in, they will be redirected to the sign in page if they try to interact with ANY element on the page. The appropriate buttons will be displayed in their navigation bar or hamburger menu as outlined above. 
 
-#### Access: 
-* The Discovery, Footprint, and Quizzes tabs are only visible when users are signed in.
-* The Sign Up and Sign in tabs are only visible when users are signed out.
-* These tabs will never be displayed at the same time; one is always chosen based on the current user’s signed in/out state.
-
 ### Tabs Bar
 #### Features:
-* Each tabs bar will contain always contain at maximum 2 tabs displayed horizontally across the page with their specific headings. These are equally spaced within the bar (**see Figures 9 & Figures 15 for examples of the Tabs Bar**).
+* Each tabs bar will contain always contain at maximum 2 tabs displayed horizontally across the page with their specific headings. These are equally spaced within the bar (**Figure 15 for example of the Tabs Bar**).
 
 #### Functionality:
 * When a tab is clicked, the corresponding component will open up below the tab
 * The currently selected tab should be indicated with a small arrow below it.
 * The tab the user is currently on will be disabled, preventing users from navigating to the tab they are already on. The other tab will remain enabled. 
 * Details for how each tab bar functions is provided in the functionality of those respective screens in their respective tables below. These tab bars are located on the following pages:
-     * Individual map pages that a user views after clicking on a particular map from the Discovery Screen’s homepage table. 
      * The Footprint Screen’s home page.
 
 #### Success: 
@@ -288,11 +282,11 @@ Signed in users cannot access the sign in form and will be redirected to the Dis
 * If a user is not signed in, there will be no tab bars visible elsewhere in the application.
 
 
-### Discovery
+### Discover
 #### Features:
 * This section should contain a scrollable world map.
 * The shorelines of countries should be lined with clickable circles containing numbers denoting the total number of plastics that have been collected from the respective area along the shoreline.
-* Data is retrieved from: http://www.marinedebris.engr.uga.edu/newmap/
+* Data is retrieved and downloaded as a .JSON file with permission and credit to: http://www.marinedebris.engr.uga.edu/newmap/
 * In mobile view: a back arrow should be placed at the top left corner of the screen.
 * **See Figure 10.a and 10.b for a more in-depth look of the design details.**
 
