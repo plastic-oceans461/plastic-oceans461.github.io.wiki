@@ -94,3 +94,30 @@ Attendees: Lisa, Alexis, Vanessa, Jane
 ## TODO List
 * Finish writing up architectural specification
 * Create a visual of our data model
+
+
+***
+
+
+# May 11, 2018
+Attendees: Lisa, Alexis, Vanessa, Jane
+
+## Agenda
+* Decide on formatting for verification plan
+* Split up sections of verification plan
+* Complete one section each
+
+## Summary of Discussions
+* Verification plan
+    * Since the verification plan asks for specific instructions for the tester, we decided to format it so that each requirement has a specific set of steps for the tester to go through. 
+
+## Accomplishments
+Completed most sections of verification plan
+
+## Problems
+* Certain tests require lots of steps
+* When is it appropriate to ask tester to verify what they see?
+
+## TODO List
+* Complete rest of manual tests
+* Write out all automated tests
