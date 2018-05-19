@@ -5,7 +5,11 @@
      * The user is considered to be using a mobile device if their screen width is less than or equal to 700 px (**see Figure 1.a**).
      * The user is considered to be using a desktop device if their screen width is more than 700 px (**see Figure 1.b**).
 * Has a database that stores user information and credentials that the application can securely access when making requests.
-* The User Profile is always accessible via the user icon on the top right corner.
+* The User Profile is always accessible via the user icon on the top right corner (mobile view) or in the drawer menu (desktop view) on the left.
+* For all screens, except Opening, Sign In, and Sign Up, they will the corresponding navigation components:
+    * Mobile View: There is a top header with the appropriate text indicating what page the user is on. Such as, "Quiz Results", "Profile", or "Footprint". The bottom navigation is always visible and includes links for the following tabs: "Discover", "Footprint", and "Quizzes" (**see Figure 1.a**).
+    * Web View: There is a top header that includes the text Plastic Oceans with a small ocean icon along with the drawer menu icon and corresponding links (Discovery, Footprint, and Quizzes).
+        * If the drawer menu is opened, the following information will be displayed: the user's username, the user's avatar, a link to their profile, a link to account settings, and a logout button (**see Figure 1.b**).
 
 <p align="middle">
 <a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/New%20Mobile.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/New%20Mobile.jpeg" hspace="10" width="250px"/></a>
@@ -16,8 +20,9 @@
 ### Opening Screen
 #### Features:
 * This screen should contain no header or bottom navigation (since the user is logged out) if in mobile view.
-* This screen should contain a top header with the text Plastic Oceans along with the drawer icon and corresponding links (Discovery, Footprint, and Quizzes) if in desktop view.
+* This screen should contain a top header with the text Plastic Oceans with a small ocean icon along with the drawer icon and corresponding links (Discovery, Footprint, and Quizzes) if in desktop view.
     * If any of the links are clicked on and the user is not logged in, an error message will be displayed: "You are not logged in. Log in here."
+    * If the user opens the drawer menu, the following error message will be displayed: "You are not logged in. Log in here."
 * This screen should contain a subheader called "Help reduce your plastic footprint."
 * This screen contains two buttons  (**see Figure 2**):
     * Sign Up Button - Takes the user to the Sign Up Screen
@@ -36,6 +41,7 @@ A user who is already signed in should not be able to access this screen and sho
 * This screen should contain a top header (with the text Plastic Oceans), but contain no bottom navigation (since the user is logged out) if in mobile view.
 * This screen should contain a top header with the text Plastic Oceans along with the drawer icon and corresponding links (Discovery, Footprint, and Quizzes) if in desktop view.
     * If any of the links are clicked on and the user is not logged in, an error message will be displayed: "You are not logged in. Log in here."
+    * If the user opens the drawer menu, the following error message will be displayed: "You are not logged in. Log in here."
 * Should contain 7 text fields:
     * first name (required)
     * last name (required)
@@ -91,8 +97,9 @@ A user who is already signed in should not be able to access this screen and sho
 ### Sign In Screen
 #### Features: 
 * This screen should contain a top header (with the text Plastic Oceans), but contain no bottom navigation (since the user is logged out) if in mobile view.
-* This screen should contain a top header with the text Plastic Oceans along with the drawer icon and corresponding links (Discovery, Footprint, and Quizzes) if in desktop view.
+* This screen should contain a top header with the text Plastic Oceans with a small ocean icon along with the drawer icon and corresponding links (Discovery, Footprint, and Quizzes) if in desktop view.
     * If any of the links are clicked on and the user is not logged in, an error message will be displayed: "You are not logged in. Log in here."
+    * If the user opens the drawer menu, the following error message will be displayed: "You are not logged in. Log in here."
 * Should contain 2 text fields:
     * Text field for email address (required)
     * Text field for password (required); input is displayed as dots/asterisks to protect the user’s data and to provide privacy. 
