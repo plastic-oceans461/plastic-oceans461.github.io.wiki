@@ -316,11 +316,12 @@ Functionality:
      * An icon of a location pin + the scope of the quiz (e.g. “Global”)
      * The ratio of questions answered correctly + “correct” if user has taken the quiz before and “Not Taken” if the user has not taken the quiz before
      * An arrow pointing to the right to denote that the quiz can be clicked on.
-     * The quiz content comes from our Firebase database under the "Quizzes" section. Within "Quizzes" there are three quizzes labled "Quiz 1", "Quiz 2", "Quiz 3". After querying the database, an object will returned that looks like Figure 11.b.
+     * The quiz content comes from our Firebase database under the "Quizzes" section. Within "Quizzes" there are three quizzes labeled "Quiz 1", "Quiz 2", "Quiz 3". After querying the database, an object will returned that looks like Figure 11.b, which includes the respective quiz questions and correct and incorrect answers.
+     * If a user refreshes the page at any time while taking a quiz, their progress is _not saved_ and they are returned back to the beginning of the quiz they had open.
 * **See Figure 11.a for a more in-depth look of the design details.**
 
 #### Functionality:
-* Clicking on a button (e.g. “Level One Quiz” button) should open up the corresponding Question Screen titled with the name of the quiz (e.g. “Level One Quiz”) and the questions associated with that particular quiz.
+* Clicking on a button (e.g. “Level One Quiz” button) should open up the corresponding Question Screen titled with the name of the quiz (e.g. “Level One Quiz”) and the questions associated with that particular quiz with one question displayed at a time.
 
 #### Page Access:
 * Only signed in users may access the information under this screen and will be redirected to the Sign In Screen if they’re not logged in.
