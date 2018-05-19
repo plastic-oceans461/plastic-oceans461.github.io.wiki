@@ -34,7 +34,7 @@
 A user who is already signed in should not be able to access this screen and should instead be redirected to the Discovery screen.
 
 <p align="middle">
-<a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/New%20Opening.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/New%20Opening.jpeg" hspace="10" width="250px"/></a>
+<a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/New%20Opening2.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/New%20Opening2.jpeg" hspace="10" width="250px"/></a>
 </p>
 <p><em><b>Figure 2.</b> What the user will see when they first open the application.</em></p>
 
@@ -137,7 +137,7 @@ A user who is already signed in should not be able to access this screen and sho
 Signed in users cannot access the sign in form and will be redirected to the Discovery Screen instead.
 
 <p align="middle">
-<a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/Sign%20In.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/Sign%20In.jpeg" hspace="10" width="250px"/></a>
+<a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/Sign%20In2.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/Sign%20In2.jpeg" hspace="10" width="250px"/></a>
 </p>
 <p><em><b>Figure 4.</b> The sign in form for our application.</em></p>
 
@@ -184,7 +184,7 @@ Signed in users cannot access the sign in form and will be redirected to the Dis
 * If errors occur with the content they are entering in the text fields, an appropriate error should be displayed below the text field in a darker red font color and a smaller font size. This error text should be a real-time update and be displayed as the user types without the need to click submit to see the errors. 
  
 <p align="middle">
-<a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/Forgot%20Password.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/Forgot%20Password.jpeg" hspace="10" width="250px"/></a>
+<a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/Forgot%20Password2.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/Forgot%20Password2.jpeg" hspace="10" width="250px"/></a>
 </p>
 <p><em><b>Figure 5.</b> What a user will see when they forgot their password.</em></p>
 
@@ -424,7 +424,7 @@ Functionality:
 * Only signed in users may access the information under this screen and will be redirected to the Sign In Screen if they’re not logged in.
 
 <p align="middle">
-<a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/footprint-listview.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/footprint-listview.jpeg" hspace="10" width="250px"/></a>
+<a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/footprint-listview2.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/footprint-listview2.jpeg" hspace="10" width="250px"/></a>
 </p>
 <p><em><b>& 15</b> The screen shown when a user clicks on the "Footprint" tab. The screen is split into two sections, location and pledges, where the pledges are displayed in a list view</em></p>
 
@@ -455,12 +455,12 @@ Functionality:
 
 
 <p align="middle">
-<a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/footprint-pickwaste.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/footprint-pickwaste.jpeg" hspace="10" width="250px"/></a>
+<a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/footprint-pickwaste2.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/footprint-pickwaste2.jpeg" hspace="10" width="250px"/></a>
 </p>
 <p><em><b>Figure 16.</b> The screen shown the is what is displayed as soon as a user accepts a pledge. They must then indicate how much waste they think they will avoid by taking that pledge.</em></p>
 
 <p align="middle">
-<a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/footprint-accept.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/footprint-accept.jpeg" hspace="10" width="250px"/></a>
+<a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/footprint-accept2.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/footprint-accept2.jpeg" hspace="10" width="250px"/></a>
 </p>
 <p><em><b>Figure 17</b> The screen shown occurs when a user is done inputting how much waste they will avoid.</em></p>
 
@@ -487,8 +487,8 @@ Functionality:
 
 
 <p align="middle">
-<a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/footprint-active.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/footprint-active.jpeg" hspace="10" width="250px"/></a>
-<a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/footprint-confirm%20delete.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/footprint-confirm%20delete.jpeg" hspace="10" width="250px"/></a>
+<a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/footprint-active2.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/footprint-active2.jpeg" hspace="10" width="250px"/></a>
+<a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/footprint-confirm%20delete2.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/footprint-confirm%20delete2.jpeg" hspace="10" width="250px"/></a>
 </p>
 <p><em><b>Figure 18.a & 18.b.</b> The screen shown after clicking on the "Active Pledges" tab. Also shows the dialogue box that pops up when a user attempts to delete a pledge.</em></p>
 
@@ -507,7 +507,7 @@ Functionality:
 * Only signed in users may access the information under this screen and will be redirected to the Sign In Screen if they’re not logged in.
 
 <p align="middle">
-<a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/profile-main.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/profile-main.jpeg" hspace="10" width="250px"/></a>
+<a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/profile-main2.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/profile-main2.jpeg" hspace="10" width="250px"/></a>
 </p>
 <p><em><b>Figure 19.</b> This is what a user's profile looks like. It displays their user name, location, and level. Additionally, their footprint and number of active pledges are shown.</em></p>
 
@@ -565,7 +565,7 @@ Functionality:
 * Only signed in users may access the information under this screen and will be redirected to the Sign In Screen if they’re not logged in.
 
 <p align="middle">
-<a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/profile-settings.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/profile-settings.jpeg" hspace="10" width="250px"/></a>
+<a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/profile-settings2.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/profile-settings2.jpeg" hspace="10" width="250px"/></a>
 <a href="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/profile-settingsconfirm.jpeg"><img src="https://raw.githubusercontent.com/lisakoss/plastic-oceans/master/imgs/mockups/new/profile-settingsconfirm.jpeg" hspace="10" width="250px"/></a>
 </p>
 <p><em><b>Figure 20.a & 20.b.</b> The settings for a profile contains all of the information from their initial signup that can be edited whenever the user chooses to. A popup box will occur (20.b) when the user saves their settings, alerting them that their information has been successfully updated.</em></p>
