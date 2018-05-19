@@ -19,10 +19,11 @@
 
 ### Opening Screen
 #### Features:
-* This screen should contain no header or bottom navigation (since the user is logged out) if in mobile view.
-* This screen should contain a top header with the text Plastic Oceans with a small ocean icon along with the drawer icon and corresponding links (Discovery, Footprint, and Quizzes) if in desktop view.
-    * If any of the links are clicked on and the user is not logged in, an error message will be displayed: "You are not logged in. Log in here."
-    * If the user opens the drawer menu, the following error message will be displayed: "You are not logged in. Log in here."
+* Mobile view: This screen should contain no header or bottom navigation (since the user is logged out).
+* Desktop view: This screen should contain a top header with the text Plastic Oceans with a small ocean icon along with the drawer icon and corresponding links (Discovery, Footprint, and Quizzes). All of the content in the drawer menu will be replaced with: 
+    * “You are not logged in. Log in here.”
+        * “Log in here” will link to the Sign In screen.
+    * Clicking on any of the three links in the navigation bar will immediately redirect the user to the Sign In Screen, prompting the user to sign in before viewing content.
 * This screen should contain a subheader called "Help reduce your plastic footprint."
 * This screen contains two buttons  (**see Figure 2**):
     * Sign Up Button - Takes the user to the Sign Up Screen
@@ -38,10 +39,11 @@ A user who is already signed in should not be able to access this screen and sho
 
 ### Sign Up Screen
 #### Features: 
-* This screen should contain a top header (with the text Plastic Oceans), but contain no bottom navigation (since the user is logged out) if in mobile view.
-* This screen should contain a top header with the text Plastic Oceans along with the drawer icon and corresponding links (Discovery, Footprint, and Quizzes) if in desktop view.
-    * If any of the links are clicked on and the user is not logged in, an error message will be displayed: "You are not logged in. Log in here."
-    * If the user opens the drawer menu, the following error message will be displayed: "You are not logged in. Log in here."
+* Mobile view: This screen should contain a top header (with the text Plastic Oceans), but contain no bottom navigation (since the user is logged out).
+* Desktop view: This screen should contain a top header with the text Plastic Oceans with a small ocean icon along with the drawer icon and corresponding links (Discovery, Footprint, and Quizzes). All of the content in the drawer menu will be replaced with: 
+    * “You are not logged in. Log in here.”
+        * “Log in here” will link to the Sign In screen.
+    * Clicking on any of the three links in the navigation bar will immediately redirect the user to the Sign In Screen, prompting the user to sign in before viewing content.
 * Should contain 7 text fields:
     * first name (required)
     * last name (required)
@@ -96,10 +98,11 @@ A user who is already signed in should not be able to access this screen and sho
 
 ### Sign In Screen
 #### Features: 
-* This screen should contain a top header (with the text Plastic Oceans), but contain no bottom navigation (since the user is logged out) if in mobile view.
-* This screen should contain a top header with the text Plastic Oceans with a small ocean icon along with the drawer icon and corresponding links (Discovery, Footprint, and Quizzes) if in desktop view.
-    * If any of the links are clicked on and the user is not logged in, an error message will be displayed: "You are not logged in. Log in here."
-    * If the user opens the drawer menu, the following error message will be displayed: "You are not logged in. Log in here."
+* Mobile view: This screen should contain a top header (with the text Plastic Oceans), but contain no bottom navigation (since the user is logged out).
+* Desktop view: This screen should contain a top header with the text Plastic Oceans with a small ocean icon along with the drawer icon and corresponding links (Discovery, Footprint, and Quizzes). All of the content in the drawer menu will be replaced with: 
+    * “You are not logged in. Log in here.”
+        * “Log in here” will link to the Sign In screen.
+    * Clicking on any of the three links in the navigation bar will immediately redirect the user to the Sign In Screen, prompting the user to sign in before viewing content.
 * Should contain 2 text fields:
     * Text field for email address (required)
     * Text field for password (required); input is displayed as dots/asterisks to protect the user’s data and to provide privacy. 
@@ -159,7 +162,7 @@ Signed in users cannot access the sign in form and will be redirected to the Dis
 ### Forgot Password Screen
 #### Features:
 * Should contain 1 text field:
-* Email text field
+    * Email text field
 * The user must provide the email address associated with their account in order to submit a lost password request. 
 * Submit button (initially shown as grey and disabled).
 * **See Figure 5 for a more in-depth look of the design details.**
@@ -193,12 +196,13 @@ Signed in users cannot access the sign in form and will be redirected to the Dis
 
 #### Functionality:
 * Displays password inputs as dots/asterisks to protect the user’s data and to provide privacy. 
-* Reset button submits the lost password request.
+* Reset button changes the user's password for their account. The user will be redirected to the App’s Sign In Screen, terminating the user’s current session, and the database will be updated with the new password after clicking the Reset button.
 
 #### Errors:
 * An error message is displayed in the following situations:
 * Password and confirm password fields do not match
-* Password and confirm password fields are left blank
+* Password field is left blank
+* Confirm Password field is left blank
 
 #### Success:
 * The user database is updated with the new password when matching input is supplied to both the new password and confirm new password text fields.
@@ -218,29 +222,29 @@ Signed in users cannot access the sign in form and will be redirected to the Dis
 
 ### Navigation Bar
 #### Features:
-* The navigation bar a component will ALWAYS contain the following enabled links when a user is signed in:
+* The navigation bar a component will ALWAYS contain the following enabled links:
      * “Discovery” + World Icon
      * “Footprint” + Footprint Icon
      * “Quizzes” + Question Mark Icon
 * The navigation bar should be displayed fixed across the screen, changing depending on the type of device that is used:
      * Desktop view: the navigation bar will be displayed across the top of the screen and will responsively resize with the screen resolution to always remain visible (**see Figure 1.b**).
-          * A hamburger menu icon will also be displayed in the left corner of the navigation bar, before the name “Plastic Oceans,” to display a sub menu that includes links to the current user’s profile and account settings as well as a button to log out of the application.
+          * A hamburger menu icon will also be displayed in the left corner of the navigation bar, before the name “Plastic Oceans” and the respective icon to display a sub menu that includes the user's avatar, links to the current user’s profile and account settings as well as a button to log out of the application.
           * This navigation bar replaces the mobile navigation bar when the width of the current screen becomes bigger than 700 px.
      * Mobile view: the navigation bar will be displayed across the bottom (**see Figure 1.a**).
-          * Additionally, this view will have a top bar, that is fixed, that includes the page title (either Discovery, Footprint, or Quizzes) along with a user icon (simple icon of a person) aligned to the right that links to the user’s profile information.
+          * Additionally, this view will have a top bar, that is fixed, that includes the page title (either Discovery, Footprint, or Quizzes) along with a user icon (simple icon of a person) aligned to the right that links to the user’s profile information for all screens except Sign In, Sign Up, and Opening (see the General section above for more details).
                * There will also be a “back” icon in the left hand corner of this bar that will redirect the current user to the previous screen they were on. 
-          * This navigation bar replaces the desktop navigation bar when the width of the current screen becomes smaller than or equal to 700 px.
+          * This mobile navigation bar replaces the desktop navigation bar when the width of the current screen becomes smaller than or equal to 700 px.
 * The desktop navigation bar should accommodate at maximum 3 links that are right aligned with the Plastic Oceans logo left aligned.
 * The mobile navigation bar should accommodate at maximum 3 tabs that are equally spaced within the bar.
 
 #### Functionality:
 * The section the user is currently viewing should be a darker color on the navigation bar than the other sections, indicating that section has been selected. 
 * The user should be able to select different sections of the navigation bar by clicking on it. The application will transition to that section, that section will be selected on the navigation bar, and the previously selected section should be unselected.
-     * Clicking on the Discovery button will take you to the Discovery Screen.
-     * Clicking on the Footprint button will take you to the Footprint Screen.
-     * Clicking on the Quizzes button will take you to the Quizzes Screen.
+     * Clicking on the Discovery button/link will take you to the Discovery Screen.
+     * Clicking on the Footprint button/link will take you to the Footprint Screen.
+     * Clicking on the Quizzes button/link will take you to the Quizzes Screen.
 * If a user clicks on a tab that they’re already viewing, the user will then be redirected to the home page of that tab:
-     * Discovery tab: this page will be the table view of the list of maps that the user can choose from to view.
+     * Discovery tab: this page will be of the marine debris map.
      * Footprint tab: this page will be the signed in user’s footprint, which includes the details about their current footprint, their average footprint, and their active pledges.
      * Quizzes tab: this page will be the table view of the list of quizzes that are currently available for the user to take.
 
@@ -250,12 +254,10 @@ Signed in users cannot access the sign in form and will be redirected to the Dis
 
 #### Failure: 
 * If a user is signed out:
-     * Mobile view: None of these tabs will be displayed to them. Instead these tabs will be replaced with tabs for:
-          * Sign Up
-          * Sign In
+     * Mobile view: The bottom navigation bar will not be visible to not logged in users.
      * Desktop view: The links will still be displayed, but all content in the hamburger menu will be replaced with an error stating:
-          * “Please sign up or sign in to view this content.”
-               * “Sign up” or “sign in” will link to the appropriate screens.
+          * “You are not logged in. Log in here.”
+               * “Log in here” will link to the Sign In screen.
           * Clicking on any of the three links in the navigation bar will immediately redirect the user to the Sign In Screen, prompting the user to sign in before viewing content.
 * If a user signs out and happens to leave another tab open where it “looks” like they’re still logged in, they will be redirected to the sign in page if they try to interact with ANY element on the page. The appropriate buttons will be displayed in their navigation bar or hamburger menu as outlined above. 
 
