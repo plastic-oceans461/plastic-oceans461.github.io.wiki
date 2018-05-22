@@ -529,7 +529,6 @@ Functionality:
 #### Functionality:
 * Each of the fields listed above should be clickable.
 * When an information field is clicked, the user should be able to edit that information.
-* When the image icon is clicked the user will be prompted to select a photo from their device to change their profile image.
 * When the back button is clicked, the user will be brought back to their User Profile and none of their changes will be updated in the user database.
 
 #### Success:
