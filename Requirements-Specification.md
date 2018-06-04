@@ -1,6 +1,6 @@
 # Plastic Oceans Requirements Specification
 
-### General
+### General (complete)
 * The application should automatically be displayed to fit the screen with correct dimensions on both desktop and mobile platforms.
      * The user is considered to be using a mobile device if their screen width is less than or equal to 700 px (**see Figure 1.a**).
      * The user is considered to be using a desktop device if their screen width is more than 700 px (**see Figure 1.b**).
@@ -18,7 +18,7 @@
 </p>
 <p><em><b>Figure 1.a & 1.b.</b> Mobile view versus the desktop view of our application. All key navigation is present in both views.</em></p>
 
-### Opening Screen
+### Opening Screen (complete)
 #### Features:
 * Mobile view: This screen should contain no header or bottom navigation (since the user is logged out).
 * Desktop view: This screen should contain a top header with the text Plastic Oceans with a small ocean icon along with the drawer icon and corresponding links (Discovery, Footprint, and Quizzes). All of the content in the drawer menu will be replaced with: 
@@ -38,7 +38,7 @@ A user who is already signed in should not be able to access this screen and sho
 </p>
 <p><em><b>Figure 2.</b> What the user will see when they first open the application.</em></p>
 
-### Sign Up Screen
+### Sign Up Screen (complete)
 #### Features: 
 * Mobile view: This screen should contain a top header (with the text Plastic Oceans), but contain no bottom navigation (since the user is logged out).
 * Desktop view: This screen should contain a top header with the text Plastic Oceans with a small ocean icon along with the drawer icon and corresponding links (Discovery, Footprint, and Quizzes). All of the content in the drawer menu will be replaced with: 
@@ -97,7 +97,7 @@ A user who is already signed in should not be able to access this screen and sho
 </p>
 <p><em><b>Figure 3.</b> The sign up form for our application.</em></p>
 
-### Sign In Screen
+### Sign In Screen (complete)
 #### Features: 
 * Mobile view: This screen should contain a top header (with the text Plastic Oceans), but contain no bottom navigation (since the user is logged out).
 * Desktop view: This screen should contain a top header with the text Plastic Oceans with a small ocean icon along with the drawer icon and corresponding links (Discovery, Footprint, and Quizzes). All of the content in the drawer menu will be replaced with: 
@@ -141,7 +141,7 @@ Signed in users cannot access the sign in form and will be redirected to the Dis
 </p>
 <p><em><b>Figure 4.</b> The sign in form for our application.</em></p>
 
-### Logout Screen
+### Logout Screen (complete)
 #### Features: 
 * An enabled button that has a label of “logout”.
      * Desktop view: displayed as the last item in the hamburger menu for easy access (**see Figure 1.b**).
@@ -160,7 +160,7 @@ Signed in users cannot access the sign in form and will be redirected to the Dis
 * Signed out users cannot access the logout screen and will be redirected to the sign up form instead. 
 
 
-### Forgot Password Screen
+### Forgot Password Screen (complete)
 #### Features:
 * Should contain 1 text field:
     * Email text field
@@ -188,7 +188,7 @@ Signed in users cannot access the sign in form and will be redirected to the Dis
 </p>
 <p><em><b>Figure 5.</b> What a user will see when they forgot their password.</em></p>
 
-### Reset Password Screen
+### Reset Password Screen (complete)
 #### Features:
 * Will contain 2 text fields:
      * New password text field (required)
@@ -221,7 +221,7 @@ Signed in users cannot access the sign in form and will be redirected to the Dis
 </p>
 <p><em><b>Figure 6.</b> What the screen looks like when a user resets their password.</em></p>
 
-### Navigation Bar
+### Navigation Bar (complete)
 #### Features:
 * The navigation bar a component will ALWAYS contain the following enabled links:
      * “Discovery” + World Icon
@@ -262,7 +262,7 @@ Signed in users cannot access the sign in form and will be redirected to the Dis
           * Clicking on any of the three links in the navigation bar will immediately redirect the user to the Sign In Screen, prompting the user to sign in before viewing content.
 * If a user signs out and happens to leave another tab open where it “looks” like they’re still logged in, they will be redirected to the sign in page if they try to interact with ANY element on the page. The appropriate buttons will be displayed in their navigation bar or hamburger menu as outlined above. 
 
-### Tabs Bar
+### Tabs Bar (complete)
 #### Features:
 * Each tabs bar will contain always contain at maximum 2 tabs displayed horizontally across the page with their specific headings. These are equally spaced within the bar (**Figure 15 for example of the Tabs Bar**).
 
@@ -283,7 +283,7 @@ Signed in users cannot access the sign in form and will be redirected to the Dis
 * If a user is not signed in, there will be no tab bars visible elsewhere in the application.
 
 
-### Discover
+### Discover (complete)
 #### Features:
 * This section should contain a scrollable world map.
 * The shorelines of countries should be lined with clickable circles containing numbers denoting the total number of plastics that have been collected from the respective area along the shoreline.
@@ -306,7 +306,7 @@ Functionality:
 </p>
 <p><em><b>Figure 10.a and 10.b</b> The screen shown when visiting the Marine Debris map. Shows the users a world map with circles filled with numbers denoting the total amount of plastic debris that was found along shorelines and disposed of.</em></p>
 
-### Quizzes Screen
+### Quizzes Screen (complete)
 #### Features:
 * This section should contain a table with 3 table rows that have clickable buttons allowing access to different levels of quizzes. There are three quizzes in total which matches the number of rows in the table. 
 * Each button will contain the following information:
@@ -334,7 +334,7 @@ Functionality:
 </p>
 <p><em><b>Figure 11.b</b> A sample of the data model of our Firebase database. Returned as an object when queried. This only shows a portion of the entire quiz model, but every quiz uses the same model in the database.</em></p>
 
-### Quizzes / Question Screen
+### Quizzes / Question Screen (complete)
 
 #### Features:
 * Each Question Screen should contain the following information:
@@ -364,7 +364,7 @@ Functionality:
 </p>
 <p><em><b>Figure 12</b> The initial screen shown when opening a quiz. The user is prompted to answer a specified number of questions that test their knowledge about ocean plastics.</em></p>
 
-### Quizzes / Answer Screen
+### Quizzes / Answer Screen (complete)
 
 #### Features:
 * The Answer Screen should contain the following information:
@@ -387,7 +387,7 @@ Functionality:
 </p>
 <p><em><b>Figure 13.a and 13.b</b> The screens shown after answering a quiz question either correctly or incorrectly. Both instances reveal why the rationale behind why the correct answer is right.</em></p>
 
-### Quizzes / Results Screen
+### Quizzes / Results Screen (complete)
 
 #### Features:
 * The Results Screen should contain the following information:
@@ -406,7 +406,7 @@ Functionality:
 </p>
 <p><em><b>Figure 14.</b> The screen shown after a user completes a quiz. Reveals how many questions they got right out of the total number they answered.</em></p>
 
-### Footprint Screen
+### Footprint Screen (complete)
 
 #### Features: 
 * This section should contain a Tabs Bar with 2 clickable tabs allowing access to different sub-features (**see Figure 15.a & 15.b**):
@@ -428,7 +428,7 @@ Functionality:
 </p>
 <p><em><b>& 15</b> The screen shown when a user clicks on the "Footprint" tab. The screen is split into two sections, location and pledges, where the pledges are displayed in a list view</em></p>
 
-### Footprint / My Footprint Screen
+### Footprint / My Footprint Screen (complete)
 #### Features:
 * This section contains the following subsections (**see Figure 15**):
      * Location
@@ -464,7 +464,7 @@ Functionality:
 </p>
 <p><em><b>Figure 17</b> The screen shown occurs when a user is done inputting how much waste they will avoid.</em></p>
 
-### Footprint / Active Pledges Screen
+### Footprint / Active Pledges Screen (complete)
 
 #### Features:
 * This section should contain a vertically scrollable list with clickable list items (**see Figure 18.a**).
@@ -492,7 +492,7 @@ Functionality:
 </p>
 <p><em><b>Figure 18.a & 18.b.</b> The screen shown after clicking on the "Active Pledges" tab. Also shows the dialogue box that pops up when a user attempts to delete a pledge.</em></p>
 
-### User Profile
+### User Profile (complete)
 #### Features:
 * The user profile should contain the following components (**see Figure 19**):
      * An image of the user (default user icon is displayed instead if the user has not added their photo)
@@ -511,7 +511,7 @@ Functionality:
 </p>
 <p><em><b>Figure 19.</b> This is what a user's profile looks like. It displays their user name, location, and level. Additionally, their footprint and number of active pledges are shown.</em></p>
 
-### User Profile / Settings
+### User Profile / Settings (complete)
 
 #### Features:
 * The settings feature should contain the following fields (**see Figure 20.a**):
